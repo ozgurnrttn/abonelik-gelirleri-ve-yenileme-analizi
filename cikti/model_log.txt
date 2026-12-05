@@ -1,0 +1,18 @@
+
+=== A) SATIN ALMA ANINDA (uygulanabilir) ===
+egitim 15,712,600 | test 3,015,049 | iptal orani egitim %4.12 test %2.82
+  Genel ortalama (temel)         AUC None  PR-AUC 0.0282  Brier 0.02755
+  Oto-yenileme bayragi (temel)   AUC 0.8563  PR-AUC 0.1642  Brier 0.09861
+  Lojistik regresyon             AUC 0.8187  PR-AUC 0.2487  Brier 0.02396  ust%10 lift 7.36
+  Gradyan artirma                AUC 0.835  PR-AUC 0.2595  Brier 0.02351  ust%10 lift 7.7
+  en onemli: Odeme yontemi, Oto-yenileme acik, Gecmis islem sayisi, Onceki odemeyle arasi (gun), Musteri suresi (gun)
+
+=== B) DONEM BITISINDE (teshis) ===
+egitim 3,610,241 | test 639,602 | iptal orani egitim %17.93 test %13.28
+  Genel ortalama (temel)         AUC None  PR-AUC 0.1328  Brier 0.11731
+  Oto-yenileme bayragi (temel)   AUC 0.7246  PR-AUC 0.2326  Brier 0.33703
+  Lojistik regresyon             AUC 0.8853  PR-AUC 0.4509  Brier 0.08919  ust%10 lift 3.68
+  Gradyan artirma                AUC 0.8789  PR-AUC 0.3888  Brier 0.09549  ust%10 lift 3.43
+  en onemli: Odeme yontemi, Oto-yenileme acik, Onceki odemeyle arasi (gun), Gecmis islem sayisi, Musteri suresi (gun)
+
+cikti/model.json yazildi

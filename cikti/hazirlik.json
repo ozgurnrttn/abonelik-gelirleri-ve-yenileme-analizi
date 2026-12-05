@@ -1,0 +1,19 @@
+{
+ "ham_satir": 22978755,
+ "ham_musteri": 2426143,
+ "mukerrer_satir_atildi": 3345,
+ "bozuk_bitis_tarihi_atildi": 7940,
+ "plan_suresi_tamir_edildi": 845920,
+ "ayrim": {
+  "iptal": 887945,
+  "deneme": 961629,
+  "odeme": 21109718,
+  "gecersiz": 8178,
+  "indirimli": 305603,
+  "ayni_gun_cok_islem": 610543
+ },
+ "temiz_satir": 22967470,
+ "aylik_tutar_ucdeger": 0,
+ "olay_toplam": 7051833,
+ "olay_sansurlu": 1391970
+}

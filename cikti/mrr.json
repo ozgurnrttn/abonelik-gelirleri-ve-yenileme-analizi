@@ -1,0 +1,1387 @@
+{
+ "siki": {
+  "seri": [
+   {
+    "ay": "2015-01",
+    "mrr": 74517275.4,
+    "arr": 894207305.2,
+    "aktif": 530699,
+    "odeyen": 522252,
+    "arpu": 142.68
+   },
+   {
+    "ay": "2015-02",
+    "mrr": 78052623.5,
+    "arr": 936631482.3,
+    "aktif": 555446,
+    "odeyen": 547758,
+    "arpu": 142.49
+   },
+   {
+    "ay": "2015-03",
+    "mrr": 91541129.5,
+    "arr": 1098493554.2,
+    "aktif": 652470,
+    "odeyen": 640259,
+    "arpu": 142.98
+   },
+   {
+    "ay": "2015-04",
+    "mrr": 90827047.1,
+    "arr": 1089924565.6,
+    "aktif": 678201,
+    "odeyen": 664613,
+    "arpu": 136.66
+   },
+   {
+    "ay": "2015-05",
+    "mrr": 85442186.6,
+    "arr": 1025306239.7,
+    "aktif": 623106,
+    "odeyen": 609529,
+    "arpu": 140.18
+   },
+   {
+    "ay": "2015-06",
+    "mrr": 97553784.6,
+    "arr": 1170645415.7,
+    "aktif": 692982,
+    "odeyen": 681883,
+    "arpu": 143.07
+   },
+   {
+    "ay": "2015-07",
+    "mrr": 102904545.5,
+    "arr": 1234854546.5,
+    "aktif": 742243,
+    "odeyen": 725415,
+    "arpu": 141.86
+   },
+   {
+    "ay": "2015-08",
+    "mrr": 107498801.2,
+    "arr": 1289985614.5,
+    "aktif": 786458,
+    "odeyen": 761993,
+    "arpu": 141.08
+   },
+   {
+    "ay": "2015-09",
+    "mrr": 110837257.9,
+    "arr": 1330047095.3,
+    "aktif": 824253,
+    "odeyen": 793878,
+    "arpu": 139.61
+   },
+   {
+    "ay": "2015-10",
+    "mrr": 112204990.7,
+    "arr": 1346459888.2,
+    "aktif": 838912,
+    "odeyen": 808636,
+    "arpu": 138.76
+   },
+   {
+    "ay": "2015-11",
+    "mrr": 118825801.6,
+    "arr": 1425909619.6,
+    "aktif": 906319,
+    "odeyen": 865690,
+    "arpu": 137.26
+   },
+   {
+    "ay": "2015-12",
+    "mrr": 120914575.8,
+    "arr": 1450974909.5,
+    "aktif": 932405,
+    "odeyen": 887674,
+    "arpu": 136.22
+   },
+   {
+    "ay": "2016-01",
+    "mrr": 124880783.4,
+    "arr": 1498569401.0,
+    "aktif": 949832,
+    "odeyen": 929615,
+    "arpu": 134.34
+   },
+   {
+    "ay": "2016-02",
+    "mrr": 128791359.4,
+    "arr": 1545496312.3,
+    "aktif": 984251,
+    "odeyen": 967114,
+    "arpu": 133.17
+   },
+   {
+    "ay": "2016-03",
+    "mrr": 117049629.9,
+    "arr": 1404595559.2,
+    "aktif": 908242,
+    "odeyen": 894319,
+    "arpu": 130.88
+   },
+   {
+    "ay": "2016-04",
+    "mrr": 118649647.9,
+    "arr": 1423795774.3,
+    "aktif": 917459,
+    "odeyen": 903519,
+    "arpu": 131.32
+   },
+   {
+    "ay": "2016-05",
+    "mrr": 119239423.9,
+    "arr": 1430873086.2,
+    "aktif": 920279,
+    "odeyen": 909143,
+    "arpu": 131.16
+   },
+   {
+    "ay": "2016-06",
+    "mrr": 121372061.5,
+    "arr": 1456464737.5,
+    "aktif": 946712,
+    "odeyen": 928021,
+    "arpu": 130.79
+   },
+   {
+    "ay": "2016-07",
+    "mrr": 134873881.1,
+    "arr": 1618486572.8,
+    "aktif": 1050046,
+    "odeyen": 1030461,
+    "arpu": 130.89
+   },
+   {
+    "ay": "2016-08",
+    "mrr": 140652137.8,
+    "arr": 1687825653.8,
+    "aktif": 1107703,
+    "odeyen": 1075518,
+    "arpu": 130.78
+   },
+   {
+    "ay": "2016-09",
+    "mrr": 141953756.0,
+    "arr": 1703445071.4,
+    "aktif": 1093743,
+    "odeyen": 1087064,
+    "arpu": 130.58
+   },
+   {
+    "ay": "2016-10",
+    "mrr": 142908459.0,
+    "arr": 1714901507.9,
+    "aktif": 1160269,
+    "odeyen": 1097138,
+    "arpu": 130.26
+   },
+   {
+    "ay": "2016-11",
+    "mrr": 144500135.4,
+    "arr": 1734001624.7,
+    "aktif": 1147997,
+    "odeyen": 1112619,
+    "arpu": 129.87
+   },
+   {
+    "ay": "2016-12",
+    "mrr": 145983591.6,
+    "arr": 1751803098.8,
+    "aktif": 1129633,
+    "odeyen": 1121688,
+    "arpu": 130.15
+   },
+   {
+    "ay": "2017-01",
+    "mrr": 148471545.7,
+    "arr": 1781658548.1,
+    "aktif": 1151418,
+    "odeyen": 1145266,
+    "arpu": 129.64
+   },
+   {
+    "ay": "2017-02",
+    "mrr": 147439451.0,
+    "arr": 1769273412.1,
+    "aktif": 1149306,
+    "odeyen": 1138193,
+    "arpu": 129.54
+   },
+   {
+    "ay": "2017-03",
+    "mrr": 149941329.7,
+    "arr": 1799295956.1,
+    "aktif": 1172680,
+    "odeyen": 1161988,
+    "arpu": 129.04
+   }
+  ],
+  "kopru": [
+   {
+    "ay": "2015-02",
+    "baslangic": 74517275.4,
+    "yeni": 6126201.3,
+    "yeniden": 0.0,
+    "genisleme": 693692.8,
+    "daralma": -140928.7,
+    "kayip": -3143617.4,
+    "bitis": 78052623.5,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-03",
+    "baslangic": 78052623.5,
+    "yeni": 15920554.1,
+    "yeniden": 1101842.0,
+    "genisleme": 679263.4,
+    "daralma": -159402.5,
+    "kayip": -4053751.0,
+    "bitis": 91541129.5,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-04",
+    "baslangic": 91541129.5,
+    "yeni": 5393584.5,
+    "yeniden": 1502263.8,
+    "genisleme": 889147.7,
+    "daralma": -4400946.8,
+    "kayip": -4098131.7,
+    "bitis": 90827047.1,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-05",
+    "baslangic": 90827047.1,
+    "yeni": 4668242.2,
+    "yeniden": 1744205.2,
+    "genisleme": 5493499.8,
+    "daralma": -1678997.7,
+    "kayip": -15611810.1,
+    "bitis": 85442186.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-06",
+    "baslangic": 85442186.6,
+    "yeni": 4450145.9,
+    "yeniden": 11853865.7,
+    "genisleme": 2306358.3,
+    "daralma": -95727.0,
+    "kayip": -6403044.9,
+    "bitis": 97553784.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-07",
+    "baslangic": 97553784.6,
+    "yeni": 5926310.9,
+    "yeniden": 4198724.7,
+    "genisleme": 488533.4,
+    "daralma": -113548.4,
+    "kayip": -5149259.6,
+    "bitis": 102904545.5,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-08",
+    "baslangic": 102904545.5,
+    "yeni": 6615911.0,
+    "yeniden": 2525471.5,
+    "genisleme": 876496.7,
+    "daralma": -125348.9,
+    "kayip": -5298274.6,
+    "bitis": 107498801.2,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-09",
+    "baslangic": 107498801.2,
+    "yeni": 6049440.8,
+    "yeniden": 2801856.1,
+    "genisleme": 622996.7,
+    "daralma": -529779.5,
+    "kayip": -5606057.5,
+    "bitis": 110837257.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-10",
+    "baslangic": 110837257.9,
+    "yeni": 7196490.4,
+    "yeniden": 2619366.2,
+    "genisleme": 1019922.1,
+    "daralma": -205406.1,
+    "kayip": -9262639.9,
+    "bitis": 112204990.7,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-11",
+    "baslangic": 112204990.7,
+    "yeni": 6904746.7,
+    "yeniden": 5675255.1,
+    "genisleme": 725244.5,
+    "daralma": -270467.1,
+    "kayip": -6413968.2,
+    "bitis": 118825801.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-12",
+    "baslangic": 118825801.6,
+    "yeni": 6571541.9,
+    "yeniden": 3195532.4,
+    "genisleme": 746813.4,
+    "daralma": -444636.4,
+    "kayip": -7980477.1,
+    "bitis": 120914575.8,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-01",
+    "baslangic": 120914575.8,
+    "yeni": 8339823.0,
+    "yeniden": 3668426.3,
+    "genisleme": 800405.6,
+    "daralma": -286604.6,
+    "kayip": -8555842.7,
+    "bitis": 124880783.4,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-02",
+    "baslangic": 124880783.4,
+    "yeni": 7078431.3,
+    "yeniden": 5752006.7,
+    "genisleme": 495398.0,
+    "daralma": -293039.8,
+    "kayip": -9122220.3,
+    "bitis": 128791359.4,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-03",
+    "baslangic": 128791359.4,
+    "yeni": 5854216.8,
+    "yeniden": 3429864.3,
+    "genisleme": 439723.1,
+    "daralma": -278402.5,
+    "kayip": -21187131.2,
+    "bitis": 117049629.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-04",
+    "baslangic": 117049629.9,
+    "yeni": 3811954.6,
+    "yeniden": 4995498.8,
+    "genisleme": 919771.6,
+    "daralma": -279552.0,
+    "kayip": -7847655.0,
+    "bitis": 118649647.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-05",
+    "baslangic": 118649647.9,
+    "yeni": 4341256.6,
+    "yeniden": 4316274.4,
+    "genisleme": 654397.7,
+    "daralma": -258614.4,
+    "kayip": -8463538.3,
+    "bitis": 119239423.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-06",
+    "baslangic": 119239423.9,
+    "yeni": 4725773.5,
+    "yeniden": 4155417.6,
+    "genisleme": 506362.8,
+    "daralma": -265570.4,
+    "kayip": -6989345.9,
+    "bitis": 121372061.5,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-07",
+    "baslangic": 121372061.5,
+    "yeni": 5718466.7,
+    "yeniden": 15898000.5,
+    "genisleme": 580861.3,
+    "daralma": -1592007.7,
+    "kayip": -7103501.2,
+    "bitis": 134873881.1,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-08",
+    "baslangic": 134873881.1,
+    "yeni": 5357924.8,
+    "yeniden": 5966151.7,
+    "genisleme": 1475947.2,
+    "daralma": -305607.3,
+    "kayip": -6716159.7,
+    "bitis": 140652137.8,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-09",
+    "baslangic": 140652137.8,
+    "yeni": 4146857.6,
+    "yeniden": 4069126.7,
+    "genisleme": 855005.0,
+    "daralma": -373595.3,
+    "kayip": -7395775.9,
+    "bitis": 141953756.0,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-10",
+    "baslangic": 141953756.0,
+    "yeni": 4211996.1,
+    "yeniden": 3896651.4,
+    "genisleme": 566583.4,
+    "daralma": -473559.6,
+    "kayip": -7246968.3,
+    "bitis": 142908459.0,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-11",
+    "baslangic": 142908459.0,
+    "yeni": 4163882.0,
+    "yeniden": 3929281.8,
+    "genisleme": 841081.5,
+    "daralma": -386664.7,
+    "kayip": -6955904.2,
+    "bitis": 144500135.4,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-12",
+    "baslangic": 144500135.4,
+    "yeni": 5327689.5,
+    "yeniden": 4618332.0,
+    "genisleme": 891920.0,
+    "daralma": -498410.0,
+    "kayip": -8856075.2,
+    "bitis": 145983591.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2017-01",
+    "baslangic": 145983591.6,
+    "yeni": 4636371.3,
+    "yeniden": 5961239.5,
+    "genisleme": 615621.1,
+    "daralma": -447177.9,
+    "kayip": -8278099.9,
+    "bitis": 148471545.7,
+    "fark": 0.0
+   },
+   {
+    "ay": "2017-02",
+    "baslangic": 148471545.7,
+    "yeni": 4550643.0,
+    "yeniden": 4018114.0,
+    "genisleme": 635581.7,
+    "daralma": -1144014.5,
+    "kayip": -9092418.9,
+    "bitis": 147439451.0,
+    "fark": 0.0
+   },
+   {
+    "ay": "2017-03",
+    "baslangic": 147439451.0,
+    "yeni": 4418107.5,
+    "yeniden": 5662959.4,
+    "genisleme": 601048.5,
+    "daralma": -443292.4,
+    "kayip": -7736944.3,
+    "bitis": 149941329.7,
+    "fark": 0.0
+   }
+  ],
+  "oran": [
+   {
+    "ay": "2015-02",
+    "musteri_kaybi": 4.45,
+    "brut_gelir_kaybi": 4.41,
+    "brut_gelir_tutma": 95.59,
+    "net_gelir_tutma": 96.52
+   },
+   {
+    "ay": "2015-03",
+    "musteri_kaybi": 5.36,
+    "brut_gelir_kaybi": 5.4,
+    "brut_gelir_tutma": 94.6,
+    "net_gelir_tutma": 95.47
+   },
+   {
+    "ay": "2015-04",
+    "musteri_kaybi": 5.03,
+    "brut_gelir_kaybi": 9.28,
+    "brut_gelir_tutma": 90.72,
+    "net_gelir_tutma": 91.69
+   },
+   {
+    "ay": "2015-05",
+    "musteri_kaybi": 16.56,
+    "brut_gelir_kaybi": 19.04,
+    "brut_gelir_tutma": 80.96,
+    "net_gelir_tutma": 87.01
+   },
+   {
+    "ay": "2015-06",
+    "musteri_kaybi": 8.47,
+    "brut_gelir_kaybi": 7.61,
+    "brut_gelir_tutma": 92.39,
+    "net_gelir_tutma": 95.09
+   },
+   {
+    "ay": "2015-07",
+    "musteri_kaybi": 6.01,
+    "brut_gelir_kaybi": 5.39,
+    "brut_gelir_tutma": 94.61,
+    "net_gelir_tutma": 95.11
+   },
+   {
+    "ay": "2015-08",
+    "musteri_kaybi": 6.35,
+    "brut_gelir_kaybi": 5.27,
+    "brut_gelir_tutma": 94.73,
+    "net_gelir_tutma": 95.58
+   },
+   {
+    "ay": "2015-09",
+    "musteri_kaybi": 6.97,
+    "brut_gelir_kaybi": 5.71,
+    "brut_gelir_tutma": 94.29,
+    "net_gelir_tutma": 94.87
+   },
+   {
+    "ay": "2015-10",
+    "musteri_kaybi": 10.8,
+    "brut_gelir_kaybi": 8.54,
+    "brut_gelir_tutma": 91.46,
+    "net_gelir_tutma": 92.38
+   },
+   {
+    "ay": "2015-11",
+    "musteri_kaybi": 7.97,
+    "brut_gelir_kaybi": 5.96,
+    "brut_gelir_tutma": 94.04,
+    "net_gelir_tutma": 94.69
+   },
+   {
+    "ay": "2015-12",
+    "musteri_kaybi": 9.63,
+    "brut_gelir_kaybi": 7.09,
+    "brut_gelir_tutma": 92.91,
+    "net_gelir_tutma": 93.54
+   },
+   {
+    "ay": "2016-01",
+    "musteri_kaybi": 10.02,
+    "brut_gelir_kaybi": 7.31,
+    "brut_gelir_tutma": 92.69,
+    "net_gelir_tutma": 93.35
+   },
+   {
+    "ay": "2016-02",
+    "musteri_kaybi": 8.04,
+    "brut_gelir_kaybi": 7.54,
+    "brut_gelir_tutma": 92.46,
+    "net_gelir_tutma": 92.86
+   },
+   {
+    "ay": "2016-03",
+    "musteri_kaybi": 16.09,
+    "brut_gelir_kaybi": 16.67,
+    "brut_gelir_tutma": 83.33,
+    "net_gelir_tutma": 83.67
+   },
+   {
+    "ay": "2016-04",
+    "musteri_kaybi": 7.03,
+    "brut_gelir_kaybi": 6.94,
+    "brut_gelir_tutma": 93.06,
+    "net_gelir_tutma": 93.84
+   },
+   {
+    "ay": "2016-05",
+    "musteri_kaybi": 7.42,
+    "brut_gelir_kaybi": 7.35,
+    "brut_gelir_tutma": 92.65,
+    "net_gelir_tutma": 93.2
+   },
+   {
+    "ay": "2016-06",
+    "musteri_kaybi": 5.93,
+    "brut_gelir_kaybi": 6.08,
+    "brut_gelir_tutma": 93.92,
+    "net_gelir_tutma": 94.34
+   },
+   {
+    "ay": "2016-07",
+    "musteri_kaybi": 6.53,
+    "brut_gelir_kaybi": 7.16,
+    "brut_gelir_tutma": 92.84,
+    "net_gelir_tutma": 93.31
+   },
+   {
+    "ay": "2016-08",
+    "musteri_kaybi": 4.96,
+    "brut_gelir_kaybi": 5.21,
+    "brut_gelir_tutma": 94.79,
+    "net_gelir_tutma": 95.89
+   },
+   {
+    "ay": "2016-09",
+    "musteri_kaybi": 6.76,
+    "brut_gelir_kaybi": 5.52,
+    "brut_gelir_tutma": 94.48,
+    "net_gelir_tutma": 95.08
+   },
+   {
+    "ay": "2016-10",
+    "musteri_kaybi": 4.68,
+    "brut_gelir_kaybi": 5.44,
+    "brut_gelir_tutma": 94.56,
+    "net_gelir_tutma": 94.96
+   },
+   {
+    "ay": "2016-11",
+    "musteri_kaybi": 8.92,
+    "brut_gelir_kaybi": 5.14,
+    "brut_gelir_tutma": 94.86,
+    "net_gelir_tutma": 95.45
+   },
+   {
+    "ay": "2016-12",
+    "musteri_kaybi": 8.14,
+    "brut_gelir_kaybi": 6.47,
+    "brut_gelir_tutma": 93.53,
+    "net_gelir_tutma": 94.14
+   },
+   {
+    "ay": "2017-01",
+    "musteri_kaybi": 5.35,
+    "brut_gelir_kaybi": 5.98,
+    "brut_gelir_tutma": 94.02,
+    "net_gelir_tutma": 94.44
+   },
+   {
+    "ay": "2017-02",
+    "musteri_kaybi": 5.98,
+    "brut_gelir_kaybi": 6.89,
+    "brut_gelir_tutma": 93.11,
+    "net_gelir_tutma": 93.53
+   },
+   {
+    "ay": "2017-03",
+    "musteri_kaybi": 4.76,
+    "brut_gelir_kaybi": 5.55,
+    "brut_gelir_tutma": 94.45,
+    "net_gelir_tutma": 94.86
+   }
+  ]
+ },
+ "toleransli": {
+  "seri": [
+   {
+    "ay": "2015-01",
+    "mrr": 74517275.4,
+    "arr": 894207305.2,
+    "aktif": 530699,
+    "odeyen": 522252,
+    "arpu": 142.68
+   },
+   {
+    "ay": "2015-02",
+    "mrr": 79148697.1,
+    "arr": 949784364.8,
+    "aktif": 563100,
+    "odeyen": 555217,
+    "arpu": 142.55
+   },
+   {
+    "ay": "2015-03",
+    "mrr": 92899661.3,
+    "arr": 1114795935.5,
+    "aktif": 661819,
+    "odeyen": 649501,
+    "arpu": 143.03
+   },
+   {
+    "ay": "2015-04",
+    "mrr": 92292273.8,
+    "arr": 1107507285.3,
+    "aktif": 688268,
+    "odeyen": 674570,
+    "arpu": 136.82
+   },
+   {
+    "ay": "2015-05",
+    "mrr": 97500500.0,
+    "arr": 1170005999.9,
+    "aktif": 703373,
+    "odeyen": 689666,
+    "arpu": 141.37
+   },
+   {
+    "ay": "2015-06",
+    "mrr": 100958488.9,
+    "arr": 1211501867.3,
+    "aktif": 716822,
+    "odeyen": 705498,
+    "arpu": 143.1
+   },
+   {
+    "ay": "2015-07",
+    "mrr": 104766997.7,
+    "arr": 1257203972.5,
+    "aktif": 755024,
+    "odeyen": 738080,
+    "arpu": 141.95
+   },
+   {
+    "ay": "2015-08",
+    "mrr": 109473917.0,
+    "arr": 1313687003.9,
+    "aktif": 800046,
+    "odeyen": 775436,
+    "arpu": 141.18
+   },
+   {
+    "ay": "2015-09",
+    "mrr": 112615316.6,
+    "arr": 1351383799.1,
+    "aktif": 836615,
+    "odeyen": 805987,
+    "arpu": 139.72
+   },
+   {
+    "ay": "2015-10",
+    "mrr": 117072692.3,
+    "arr": 1404872307.2,
+    "aktif": 875366,
+    "odeyen": 844265,
+    "arpu": 138.67
+   },
+   {
+    "ay": "2015-11",
+    "mrr": 121180595.1,
+    "arr": 1454167141.4,
+    "aktif": 922718,
+    "odeyen": 881784,
+    "arpu": 137.43
+   },
+   {
+    "ay": "2015-12",
+    "mrr": 123657991.4,
+    "arr": 1483895896.9,
+    "aktif": 951722,
+    "odeyen": 906598,
+    "arpu": 136.4
+   },
+   {
+    "ay": "2016-01",
+    "mrr": 129346617.9,
+    "arr": 1552159414.9,
+    "aktif": 980760,
+    "odeyen": 959838,
+    "arpu": 134.76
+   },
+   {
+    "ay": "2016-02",
+    "mrr": 130942267.9,
+    "arr": 1571307214.7,
+    "aktif": 999182,
+    "odeyen": 981837,
+    "arpu": 133.36
+   },
+   {
+    "ay": "2016-03",
+    "mrr": 120912835.6,
+    "arr": 1450954026.9,
+    "aktif": 935127,
+    "odeyen": 920976,
+    "arpu": 131.29
+   },
+   {
+    "ay": "2016-04",
+    "mrr": 120934203.9,
+    "arr": 1451210447.2,
+    "aktif": 933177,
+    "odeyen": 919103,
+    "arpu": 131.58
+   },
+   {
+    "ay": "2016-05",
+    "mrr": 121434829.7,
+    "arr": 1457217957.0,
+    "aktif": 935145,
+    "odeyen": 923859,
+    "arpu": 131.44
+   },
+   {
+    "ay": "2016-06",
+    "mrr": 123896803.4,
+    "arr": 1486761641.2,
+    "aktif": 964059,
+    "odeyen": 945188,
+    "arpu": 131.08
+   },
+   {
+    "ay": "2016-07",
+    "mrr": 137541778.6,
+    "arr": 1650501343.5,
+    "aktif": 1068072,
+    "odeyen": 1048110,
+    "arpu": 131.23
+   },
+   {
+    "ay": "2016-08",
+    "mrr": 142979563.1,
+    "arr": 1715754757.2,
+    "aktif": 1124737,
+    "odeyen": 1090923,
+    "arpu": 131.06
+   },
+   {
+    "ay": "2016-09",
+    "mrr": 144534097.7,
+    "arr": 1734409172.2,
+    "aktif": 1112061,
+    "odeyen": 1104161,
+    "arpu": 130.9
+   },
+   {
+    "ay": "2016-10",
+    "mrr": 145386676.6,
+    "arr": 1744640118.6,
+    "aktif": 1176986,
+    "odeyen": 1113705,
+    "arpu": 130.54
+   },
+   {
+    "ay": "2016-11",
+    "mrr": 146987619.6,
+    "arr": 1763851434.7,
+    "aktif": 1165235,
+    "odeyen": 1129023,
+    "arpu": 130.19
+   },
+   {
+    "ay": "2016-12",
+    "mrr": 150138749.9,
+    "arr": 1801664999.1,
+    "aktif": 1162227,
+    "odeyen": 1153779,
+    "arpu": 130.13
+   },
+   {
+    "ay": "2017-01",
+    "mrr": 151162876.0,
+    "arr": 1813954511.8,
+    "aktif": 1169954,
+    "odeyen": 1163547,
+    "arpu": 129.92
+   },
+   {
+    "ay": "2017-02",
+    "mrr": 151541159.5,
+    "arr": 1818493914.5,
+    "aktif": 1181242,
+    "odeyen": 1169968,
+    "arpu": 129.53
+   },
+   {
+    "ay": "2017-03",
+    "mrr": 149941329.7,
+    "arr": 1799295956.1,
+    "aktif": 1172680,
+    "odeyen": 1161988,
+    "arpu": 129.04
+   }
+  ],
+  "kopru": [
+   {
+    "ay": "2015-02",
+    "baslangic": 74517275.4,
+    "yeni": 6126201.3,
+    "yeniden": 0.0,
+    "genisleme": 693692.8,
+    "daralma": -140928.7,
+    "kayip": -2047543.8,
+    "bitis": 79148697.1,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-03",
+    "baslangic": 79148697.1,
+    "yeni": 15920554.1,
+    "yeniden": 0.0,
+    "genisleme": 711343.9,
+    "daralma": -185714.6,
+    "kayip": -2695219.2,
+    "bitis": 92899661.3,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-04",
+    "baslangic": 92899661.3,
+    "yeni": 5393584.5,
+    "yeniden": 173275.2,
+    "genisleme": 909597.9,
+    "daralma": -4450940.1,
+    "kayip": -2632905.1,
+    "bitis": 92292273.8,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-05",
+    "baslangic": 92292273.8,
+    "yeni": 4668242.2,
+    "yeniden": 323090.0,
+    "genisleme": 5515671.3,
+    "daralma": -1745280.6,
+    "kayip": -3553496.7,
+    "bitis": 97500500.0,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-06",
+    "baslangic": 97500500.0,
+    "yeni": 4450145.9,
+    "yeniden": 321536.0,
+    "genisleme": 2334371.5,
+    "daralma": -649723.8,
+    "kayip": -2998340.6,
+    "bitis": 100958488.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-07",
+    "baslangic": 100958488.9,
+    "yeni": 5926310.9,
+    "yeniden": 712224.3,
+    "genisleme": 619487.3,
+    "daralma": -162706.3,
+    "kayip": -3286807.5,
+    "bitis": 104766997.7,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-08",
+    "baslangic": 104766997.7,
+    "yeni": 6615911.0,
+    "yeniden": 712682.0,
+    "genisleme": 901172.6,
+    "daralma": -199687.5,
+    "kayip": -3323158.8,
+    "bitis": 109473917.0,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-09",
+    "baslangic": 109473917.0,
+    "yeni": 6049440.8,
+    "yeniden": 881390.8,
+    "genisleme": 648821.8,
+    "daralma": -610255.0,
+    "kayip": -3827998.8,
+    "bitis": 112615316.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-10",
+    "baslangic": 112615316.6,
+    "yeni": 7196490.4,
+    "yeniden": 868274.5,
+    "genisleme": 1060626.8,
+    "daralma": -273077.7,
+    "kayip": -4394938.3,
+    "bitis": 117072692.3,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-11",
+    "baslangic": 117072692.3,
+    "yeni": 6904746.7,
+    "yeniden": 890889.1,
+    "genisleme": 835909.2,
+    "daralma": -464467.4,
+    "kayip": -4059174.7,
+    "bitis": 121180595.1,
+    "fark": 0.0
+   },
+   {
+    "ay": "2015-12",
+    "baslangic": 121180595.1,
+    "yeni": 6571541.9,
+    "yeniden": 1005303.4,
+    "genisleme": 791421.0,
+    "daralma": -653808.4,
+    "kayip": -5237061.5,
+    "bitis": 123657991.4,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-01",
+    "baslangic": 123657991.4,
+    "yeni": 8339823.0,
+    "yeniden": 1021527.9,
+    "genisleme": 871297.1,
+    "daralma": -454013.2,
+    "kayip": -4090008.2,
+    "bitis": 129346617.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-02",
+    "baslangic": 129346617.9,
+    "yeni": 7078431.3,
+    "yeniden": 1400875.8,
+    "genisleme": 579223.7,
+    "daralma": -491569.1,
+    "kayip": -6971311.8,
+    "bitis": 130942267.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-03",
+    "baslangic": 130942267.9,
+    "yeni": 5854216.8,
+    "yeniden": 1455101.9,
+    "genisleme": 476090.9,
+    "daralma": -490916.4,
+    "kayip": -17323925.5,
+    "bitis": 120912835.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-04",
+    "baslangic": 120912835.6,
+    "yeni": 3811954.6,
+    "yeniden": 1212372.4,
+    "genisleme": 1004005.1,
+    "daralma": -443864.8,
+    "kayip": -5563098.9,
+    "bitis": 120934203.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-05",
+    "baslangic": 120934203.9,
+    "yeni": 4341256.6,
+    "yeniden": 2011389.6,
+    "genisleme": 759301.1,
+    "daralma": -343189.0,
+    "kayip": -6268132.4,
+    "bitis": 121434829.7,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-06",
+    "baslangic": 121434829.7,
+    "yeni": 4725773.5,
+    "yeniden": 2029893.4,
+    "genisleme": 568517.3,
+    "daralma": -397606.6,
+    "kayip": -4464603.9,
+    "bitis": 123896803.4,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-07",
+    "baslangic": 123896803.4,
+    "yeni": 5718466.7,
+    "yeniden": 13617685.8,
+    "genisleme": 637455.1,
+    "daralma": -1893028.8,
+    "kayip": -4435603.7,
+    "bitis": 137541778.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-08",
+    "baslangic": 137541778.6,
+    "yeni": 5357924.8,
+    "yeniden": 3394134.9,
+    "genisleme": 1566914.5,
+    "daralma": -492455.2,
+    "kayip": -4388734.5,
+    "bitis": 142979563.1,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-09",
+    "baslangic": 142979563.1,
+    "yeni": 4146857.6,
+    "yeniden": 1624894.0,
+    "genisleme": 1135198.6,
+    "daralma": -536981.4,
+    "kayip": -4815434.2,
+    "bitis": 144534097.7,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-10",
+    "baslangic": 144534097.7,
+    "yeni": 4211996.1,
+    "yeniden": 1533502.6,
+    "genisleme": 668309.1,
+    "daralma": -792478.2,
+    "kayip": -4768750.7,
+    "bitis": 145386676.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-11",
+    "baslangic": 145386676.6,
+    "yeni": 4163882.0,
+    "yeniden": 1581185.0,
+    "genisleme": 907805.4,
+    "daralma": -583509.3,
+    "kayip": -4468420.0,
+    "bitis": 146987619.6,
+    "fark": 0.0
+   },
+   {
+    "ay": "2016-12",
+    "baslangic": 146987619.6,
+    "yeni": 5327689.5,
+    "yeniden": 2160511.9,
+    "genisleme": 1059999.3,
+    "daralma": -696153.4,
+    "kayip": -4700916.9,
+    "bitis": 150138749.9,
+    "fark": 0.0
+   },
+   {
+    "ay": "2017-01",
+    "baslangic": 150138749.9,
+    "yeni": 4636371.3,
+    "yeniden": 1877616.3,
+    "genisleme": 741190.8,
+    "daralma": -644282.8,
+    "kayip": -5586769.6,
+    "bitis": 151162876.0,
+    "fark": 0.0
+   },
+   {
+    "ay": "2017-02",
+    "baslangic": 151162876.0,
+    "yeni": 4550643.0,
+    "yeniden": 1529950.2,
+    "genisleme": 724606.5,
+    "daralma": -1436205.7,
+    "kayip": -4990710.3,
+    "bitis": 151541159.5,
+    "fark": 0.0
+   },
+   {
+    "ay": "2017-03",
+    "baslangic": 151541159.5,
+    "yeni": 4418107.5,
+    "yeniden": 1673161.3,
+    "genisleme": 689333.0,
+    "daralma": -643487.3,
+    "kayip": -7736944.3,
+    "bitis": 149941329.7,
+    "fark": 0.0
+   }
+  ],
+  "oran": [
+   {
+    "ay": "2015-02",
+    "musteri_kaybi": 3.01,
+    "brut_gelir_kaybi": 2.94,
+    "brut_gelir_tutma": 97.06,
+    "net_gelir_tutma": 97.99
+   },
+   {
+    "ay": "2015-03",
+    "musteri_kaybi": 3.62,
+    "brut_gelir_kaybi": 3.64,
+    "brut_gelir_tutma": 96.36,
+    "net_gelir_tutma": 97.26
+   },
+   {
+    "ay": "2015-04",
+    "musteri_kaybi": 3.43,
+    "brut_gelir_kaybi": 7.63,
+    "brut_gelir_tutma": 92.37,
+    "net_gelir_tutma": 93.35
+   },
+   {
+    "ay": "2015-05",
+    "musteri_kaybi": 4.65,
+    "brut_gelir_kaybi": 5.74,
+    "brut_gelir_tutma": 94.26,
+    "net_gelir_tutma": 100.24
+   },
+   {
+    "ay": "2015-06",
+    "musteri_kaybi": 4.12,
+    "brut_gelir_kaybi": 3.74,
+    "brut_gelir_tutma": 96.26,
+    "net_gelir_tutma": 98.65
+   },
+   {
+    "ay": "2015-07",
+    "musteri_kaybi": 4.03,
+    "brut_gelir_kaybi": 3.42,
+    "brut_gelir_tutma": 96.58,
+    "net_gelir_tutma": 97.2
+   },
+   {
+    "ay": "2015-08",
+    "musteri_kaybi": 4.44,
+    "brut_gelir_kaybi": 3.36,
+    "brut_gelir_tutma": 96.64,
+    "net_gelir_tutma": 97.5
+   },
+   {
+    "ay": "2015-09",
+    "musteri_kaybi": 5.3,
+    "brut_gelir_kaybi": 4.05,
+    "brut_gelir_tutma": 95.95,
+    "net_gelir_tutma": 96.54
+   },
+   {
+    "ay": "2015-10",
+    "musteri_kaybi": 6.29,
+    "brut_gelir_kaybi": 4.15,
+    "brut_gelir_tutma": 95.85,
+    "net_gelir_tutma": 96.8
+   },
+   {
+    "ay": "2015-11",
+    "musteri_kaybi": 5.76,
+    "brut_gelir_kaybi": 3.86,
+    "brut_gelir_tutma": 96.14,
+    "net_gelir_tutma": 96.85
+   },
+   {
+    "ay": "2015-12",
+    "musteri_kaybi": 7.37,
+    "brut_gelir_kaybi": 4.86,
+    "brut_gelir_tutma": 95.14,
+    "net_gelir_tutma": 95.79
+   },
+   {
+    "ay": "2016-01",
+    "musteri_kaybi": 6.56,
+    "brut_gelir_kaybi": 3.67,
+    "brut_gelir_tutma": 96.33,
+    "net_gelir_tutma": 97.03
+   },
+   {
+    "ay": "2016-02",
+    "musteri_kaybi": 6.27,
+    "brut_gelir_kaybi": 5.77,
+    "brut_gelir_tutma": 94.23,
+    "net_gelir_tutma": 94.68
+   },
+   {
+    "ay": "2016-03",
+    "musteri_kaybi": 13.16,
+    "brut_gelir_kaybi": 13.61,
+    "brut_gelir_tutma": 86.39,
+    "net_gelir_tutma": 86.76
+   },
+   {
+    "ay": "2016-04",
+    "musteri_kaybi": 5.15,
+    "brut_gelir_kaybi": 4.97,
+    "brut_gelir_tutma": 95.03,
+    "net_gelir_tutma": 95.86
+   },
+   {
+    "ay": "2016-05",
+    "musteri_kaybi": 5.7,
+    "brut_gelir_kaybi": 5.47,
+    "brut_gelir_tutma": 94.53,
+    "net_gelir_tutma": 95.16
+   },
+   {
+    "ay": "2016-06",
+    "musteri_kaybi": 3.98,
+    "brut_gelir_kaybi": 4.0,
+    "brut_gelir_tutma": 96.0,
+    "net_gelir_tutma": 96.46
+   },
+   {
+    "ay": "2016-07",
+    "musteri_kaybi": 4.54,
+    "brut_gelir_kaybi": 5.11,
+    "brut_gelir_tutma": 94.89,
+    "net_gelir_tutma": 95.41
+   },
+   {
+    "ay": "2016-08",
+    "musteri_kaybi": 3.29,
+    "brut_gelir_kaybi": 3.55,
+    "brut_gelir_tutma": 96.45,
+    "net_gelir_tutma": 97.59
+   },
+   {
+    "ay": "2016-09",
+    "musteri_kaybi": 5.03,
+    "brut_gelir_kaybi": 3.74,
+    "brut_gelir_tutma": 96.26,
+    "net_gelir_tutma": 97.05
+   },
+   {
+    "ay": "2016-10",
+    "musteri_kaybi": 3.1,
+    "brut_gelir_kaybi": 3.85,
+    "brut_gelir_tutma": 96.15,
+    "net_gelir_tutma": 96.61
+   },
+   {
+    "ay": "2016-11",
+    "musteri_kaybi": 7.33,
+    "brut_gelir_kaybi": 3.47,
+    "brut_gelir_tutma": 96.53,
+    "net_gelir_tutma": 97.15
+   },
+   {
+    "ay": "2016-12",
+    "musteri_kaybi": 5.22,
+    "brut_gelir_kaybi": 3.67,
+    "brut_gelir_tutma": 96.33,
+    "net_gelir_tutma": 97.05
+   },
+   {
+    "ay": "2017-01",
+    "musteri_kaybi": 3.61,
+    "brut_gelir_kaybi": 4.15,
+    "brut_gelir_tutma": 95.85,
+    "net_gelir_tutma": 96.34
+   },
+   {
+    "ay": "2017-02",
+    "musteri_kaybi": 3.15,
+    "brut_gelir_kaybi": 4.25,
+    "brut_gelir_tutma": 95.75,
+    "net_gelir_tutma": 96.23
+   },
+   {
+    "ay": "2017-03",
+    "musteri_kaybi": 4.63,
+    "brut_gelir_kaybi": 5.53,
+    "brut_gelir_tutma": 94.47,
+    "net_gelir_tutma": 94.92
+   }
+  ]
+ },
+ "dolgu_satiri": 533152
+}

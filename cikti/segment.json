@@ -1,0 +1,3159 @@
+{
+ "yenileme_plan": [
+  {
+   "deger": "<=7 gun",
+   "olay": 5869,
+   "yenileme": 41.01
+  },
+  {
+   "deger": "8-31 gun",
+   "olay": 4549242,
+   "yenileme": 78.49
+  },
+  {
+   "deger": "32-100 gun",
+   "olay": 37565,
+   "yenileme": 62.52
+  },
+  {
+   "deger": "101-200 gun",
+   "olay": 123170,
+   "yenileme": 62.69
+  },
+  {
+   "deger": "200+ gun",
+   "olay": 65543,
+   "yenileme": 54.14
+  }
+ ],
+ "yenileme_fiyat": [
+  {
+   "deger": "1-100",
+   "olay": 205511,
+   "yenileme": 49.57
+  },
+  {
+   "deger": "101-140",
+   "olay": 255545,
+   "yenileme": 61.18
+  },
+  {
+   "deger": "141-160",
+   "olay": 3852986,
+   "yenileme": 79.07
+  },
+  {
+   "deger": "161-300",
+   "olay": 466802,
+   "yenileme": 86.58
+  }
+ ],
+ "yenileme_sure": [
+  {
+   "deger": "0-1 ay",
+   "olay": 458299,
+   "yenileme": 54.99
+  },
+  {
+   "deger": "1-3 ay",
+   "olay": 579028,
+   "yenileme": 73.53
+  },
+  {
+   "deger": "3-6 ay",
+   "olay": 763896,
+   "yenileme": 81.24
+  },
+  {
+   "deger": "6-12 ay",
+   "olay": 1284217,
+   "yenileme": 81.69
+  },
+  {
+   "deger": "12-24 ay",
+   "olay": 1576685,
+   "yenileme": 79.54
+  },
+  {
+   "deger": "24+ ay",
+   "olay": 119264,
+   "yenileme": 90.27
+  }
+ ],
+ "yenileme_kanal": [
+  {
+   "deger": "-1",
+   "olay": 134723,
+   "yenileme": 29.34
+  },
+  {
+   "deger": "13",
+   "olay": 8905,
+   "yenileme": 95.63
+  },
+  {
+   "deger": "3",
+   "olay": 1411344,
+   "yenileme": 83.21
+  },
+  {
+   "deger": "4",
+   "olay": 304842,
+   "yenileme": 78.0
+  },
+  {
+   "deger": "7",
+   "olay": 452917,
+   "yenileme": 54.62
+  },
+  {
+   "deger": "9",
+   "olay": 2468648,
+   "yenileme": 81.08
+  }
+ ],
+ "yenileme_oto_yenileme": [
+  {
+   "deger": "0",
+   "olay": 1911936,
+   "yenileme": 74.73
+  },
+  {
+   "deger": "1",
+   "olay": 2869453,
+   "yenileme": 79.47
+  }
+ ],
+ "yenileme_odeme_yontemi": [
+  {
+   "deger": "12",
+   "olay": 2735,
+   "yenileme": 55.8
+  },
+  {
+   "deger": "13",
+   "olay": 4184,
+   "yenileme": 62.38
+  },
+  {
+   "deger": "16",
+   "olay": 8668,
+   "yenileme": 90.75
+  },
+  {
+   "deger": "19",
+   "olay": 2014,
+   "yenileme": 3.33
+  },
+  {
+   "deger": "20",
+   "olay": 20903,
+   "yenileme": 56.18
+  },
+  {
+   "deger": "21",
+   "olay": 2723,
+   "yenileme": 45.06
+  },
+  {
+   "deger": "22",
+   "olay": 13425,
+   "yenileme": 56.91
+  },
+  {
+   "deger": "23",
+   "olay": 3008,
+   "yenileme": 13.5
+  },
+  {
+   "deger": "24",
+   "olay": 10100,
+   "yenileme": 43.01
+  },
+  {
+   "deger": "25",
+   "olay": 9222,
+   "yenileme": 69.97
+  },
+  {
+   "deger": "27",
+   "olay": 43469,
+   "yenileme": 93.61
+  },
+  {
+   "deger": "28",
+   "olay": 66089,
+   "yenileme": 58.87
+  },
+  {
+   "deger": "29",
+   "olay": 70440,
+   "yenileme": 73.58
+  },
+  {
+   "deger": "30",
+   "olay": 94931,
+   "yenileme": 88.57
+  },
+  {
+   "deger": "31",
+   "olay": 17989,
+   "yenileme": 13.04
+  },
+  {
+   "deger": "32",
+   "olay": 90574,
+   "yenileme": 60.95
+  },
+  {
+   "deger": "33",
+   "olay": 33940,
+   "yenileme": 11.89
+  },
+  {
+   "deger": "34",
+   "olay": 45961,
+   "yenileme": 5.56
+  },
+  {
+   "deger": "36",
+   "olay": 619566,
+   "yenileme": 85.06
+  },
+  {
+   "deger": "37",
+   "olay": 533879,
+   "yenileme": 94.74
+  },
+  {
+   "deger": "38",
+   "olay": 1236611,
+   "yenileme": 76.43
+  },
+  {
+   "deger": "39",
+   "olay": 200246,
+   "yenileme": 47.29
+  },
+  {
+   "deger": "40",
+   "olay": 1266149,
+   "yenileme": 93.72
+  },
+  {
+   "deger": "41",
+   "olay": 379871,
+   "yenileme": 32.87
+  }
+ ],
+ "yenileme_indirimli": [
+  {
+   "deger": "0.0",
+   "olay": 4775785,
+   "yenileme": 77.63
+  },
+  {
+   "deger": "1.0",
+   "olay": 5604,
+   "yenileme": 29.66
+  }
+ ],
+ "yenileme_genel": 77.57,
+ "yenileme_deneme": 12.04,
+ "yenileme_karisik": 67.4,
+ "olay_ucretli": 4781389,
+ "olay_deneme": 878474,
+ "yenileme_ay": [
+  {
+   "ay": "2015-01",
+   "olay": 24798,
+   "karisik": 25.71,
+   "olay_ucretli": 10658,
+   "ucretli": 32.22,
+   "olay_deneme": 14140,
+   "deneme": 20.8
+  },
+  {
+   "ay": "2015-02",
+   "olay": 104979,
+   "karisik": 77.97,
+   "olay_ucretli": 95115,
+   "ucretli": 81.5,
+   "olay_deneme": 9864,
+   "deneme": 43.94
+  },
+  {
+   "ay": "2015-03",
+   "olay": 121164,
+   "karisik": 78.13,
+   "olay_ucretli": 114322,
+   "ucretli": 79.26,
+   "olay_deneme": 6842,
+   "deneme": 59.24
+  },
+  {
+   "ay": "2015-04",
+   "olay": 216724,
+   "karisik": 54.26,
+   "olay_ucretli": 207265,
+   "ucretli": 54.91,
+   "olay_deneme": 9459,
+   "deneme": 40.09
+  },
+  {
+   "ay": "2015-05",
+   "olay": 152998,
+   "karisik": 76.6,
+   "olay_ucretli": 143052,
+   "ucretli": 80.22,
+   "olay_deneme": 9946,
+   "deneme": 24.53
+  },
+  {
+   "ay": "2015-06",
+   "olay": 324489,
+   "karisik": 42.81,
+   "olay_ucretli": 156237,
+   "ucretli": 83.21,
+   "olay_deneme": 168252,
+   "deneme": 5.29
+  },
+  {
+   "ay": "2015-07",
+   "olay": 158675,
+   "karisik": 79.01,
+   "olay_ucretli": 151263,
+   "ucretli": 82.16,
+   "olay_deneme": 7412,
+   "deneme": 14.71
+  },
+  {
+   "ay": "2015-08",
+   "olay": 166157,
+   "karisik": 76.31,
+   "olay_ucretli": 154036,
+   "ucretli": 81.84,
+   "olay_deneme": 12121,
+   "deneme": 6.05
+  },
+  {
+   "ay": "2015-09",
+   "olay": 198688,
+   "karisik": 68.02,
+   "olay_ucretli": 180185,
+   "ucretli": 74.12,
+   "olay_deneme": 18503,
+   "deneme": 8.6
+  },
+  {
+   "ay": "2015-10",
+   "olay": 202351,
+   "karisik": 69.72,
+   "olay_ucretli": 176525,
+   "ucretli": 78.42,
+   "olay_deneme": 25826,
+   "deneme": 10.25
+  },
+  {
+   "ay": "2015-11",
+   "olay": 214255,
+   "karisik": 71.49,
+   "olay_ucretli": 174872,
+   "ucretli": 82.05,
+   "olay_deneme": 39383,
+   "deneme": 24.64
+  },
+  {
+   "ay": "2015-12",
+   "olay": 241774,
+   "karisik": 61.31,
+   "olay_ucretli": 185442,
+   "ucretli": 75.12,
+   "olay_deneme": 56332,
+   "deneme": 15.85
+  },
+  {
+   "ay": "2016-01",
+   "olay": 298291,
+   "karisik": 74.38,
+   "olay_ucretli": 254517,
+   "ucretli": 84.65,
+   "olay_deneme": 43774,
+   "deneme": 14.71
+  },
+  {
+   "ay": "2016-02",
+   "olay": 231433,
+   "karisik": 62.15,
+   "olay_ucretli": 191579,
+   "ucretli": 72.93,
+   "olay_deneme": 39854,
+   "deneme": 10.31
+  },
+  {
+   "ay": "2016-03",
+   "olay": 285557,
+   "karisik": 52.04,
+   "olay_ucretli": 267712,
+   "ucretli": 54.67,
+   "olay_deneme": 17845,
+   "deneme": 12.56
+  },
+  {
+   "ay": "2016-04",
+   "olay": 205502,
+   "karisik": 72.68,
+   "olay_ucretli": 192879,
+   "ucretli": 76.71,
+   "olay_deneme": 12623,
+   "deneme": 11.23
+  },
+  {
+   "ay": "2016-05",
+   "olay": 204851,
+   "karisik": 72.03,
+   "olay_ucretli": 192033,
+   "ucretli": 75.94,
+   "olay_deneme": 12818,
+   "deneme": 13.5
+  },
+  {
+   "ay": "2016-06",
+   "olay": 202787,
+   "karisik": 75.04,
+   "olay_ucretli": 188960,
+   "ucretli": 79.41,
+   "olay_deneme": 13827,
+   "deneme": 15.24
+  },
+  {
+   "ay": "2016-07",
+   "olay": 220859,
+   "karisik": 71.88,
+   "olay_ucretli": 190279,
+   "ucretli": 81.61,
+   "olay_deneme": 30580,
+   "deneme": 11.36
+  },
+  {
+   "ay": "2016-08",
+   "olay": 213543,
+   "karisik": 78.58,
+   "olay_ucretli": 194205,
+   "ucretli": 82.1,
+   "olay_deneme": 19338,
+   "deneme": 43.26
+  },
+  {
+   "ay": "2016-09",
+   "olay": 269291,
+   "karisik": 64.73,
+   "olay_ucretli": 206461,
+   "ucretli": 81.97,
+   "olay_deneme": 62830,
+   "deneme": 8.09
+  },
+  {
+   "ay": "2016-10",
+   "olay": 249656,
+   "karisik": 72.93,
+   "olay_ucretli": 215082,
+   "ucretli": 83.19,
+   "olay_deneme": 34574,
+   "deneme": 9.15
+  },
+  {
+   "ay": "2016-11",
+   "olay": 380141,
+   "karisik": 48.47,
+   "olay_ucretli": 210829,
+   "ucretli": 83.74,
+   "olay_deneme": 169312,
+   "deneme": 4.54
+  },
+  {
+   "ay": "2016-12",
+   "olay": 265198,
+   "karisik": 70.56,
+   "olay_ucretli": 235977,
+   "ucretli": 77.94,
+   "olay_deneme": 29221,
+   "deneme": 10.99
+  },
+  {
+   "ay": "2017-01",
+   "olay": 244900,
+   "karisik": 80.2,
+   "olay_ucretli": 236711,
+   "ucretli": 81.89,
+   "olay_deneme": 8189,
+   "deneme": 31.27
+  },
+  {
+   "ay": "2017-02",
+   "olay": 248023,
+   "karisik": 83.82,
+   "olay_ucretli": 243007,
+   "ucretli": 84.39,
+   "olay_deneme": 5016,
+   "deneme": 56.18
+  },
+  {
+   "ay": "2017-03",
+   "olay": 8020,
+   "karisik": 79.76,
+   "olay_ucretli": 7851,
+   "ucretli": 80.05,
+   "olay_deneme": 169,
+   "deneme": 66.27
+  }
+ ],
+ "indirim": {
+  "kullanan_musteri": 55479,
+  "kisi_basi_indirimli_odeme": 5.51,
+  "ortalama_indirim": 20.18,
+  "kullanan_yenileme": 51.74,
+  "kullanmayan_yenileme": 77.94,
+  "kullanan_olay": 66312,
+  "son_odemesi_indirimli_yenileme": 29.66,
+  "son_odemesi_indirimli_olay": 5604
+ },
+ "cohort": [
+  {
+   "cohort": "2015-01",
+   "yas": 0,
+   "boy": 530699,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 1,
+   "boy": 530699,
+   "musteri_tutma": 97.0,
+   "gelir_tutma": 98.0
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 2,
+   "boy": 530699,
+   "musteri_tutma": 94.4,
+   "gelir_tutma": 95.7
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 3,
+   "boy": 530699,
+   "musteri_tutma": 92.6,
+   "gelir_tutma": 88.6
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 4,
+   "boy": 530699,
+   "musteri_tutma": 90.8,
+   "gelir_tutma": 91.0
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 5,
+   "boy": 530699,
+   "musteri_tutma": 89.1,
+   "gelir_tutma": 91.5
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 6,
+   "boy": 530699,
+   "musteri_tutma": 87.6,
+   "gelir_tutma": 90.1
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 7,
+   "boy": 530699,
+   "musteri_tutma": 86.2,
+   "gelir_tutma": 88.6
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 8,
+   "boy": 530699,
+   "musteri_tutma": 85.1,
+   "gelir_tutma": 87.4
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 9,
+   "boy": 530699,
+   "musteri_tutma": 83.6,
+   "gelir_tutma": 85.8
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 10,
+   "boy": 530699,
+   "musteri_tutma": 82.3,
+   "gelir_tutma": 84.3
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 11,
+   "boy": 530699,
+   "musteri_tutma": 79.6,
+   "gelir_tutma": 81.3
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 12,
+   "boy": 530699,
+   "musteri_tutma": 78.3,
+   "gelir_tutma": 79.9
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 13,
+   "boy": 530699,
+   "musteri_tutma": 73.8,
+   "gelir_tutma": 75.1
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 14,
+   "boy": 530699,
+   "musteri_tutma": 60.8,
+   "gelir_tutma": 61.1
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 15,
+   "boy": 530699,
+   "musteri_tutma": 59.1,
+   "gelir_tutma": 59.5
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 16,
+   "boy": 530699,
+   "musteri_tutma": 57.4,
+   "gelir_tutma": 57.7
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 17,
+   "boy": 530699,
+   "musteri_tutma": 56.8,
+   "gelir_tutma": 57.0
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 18,
+   "boy": 530699,
+   "musteri_tutma": 67.1,
+   "gelir_tutma": 67.2
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 19,
+   "boy": 530699,
+   "musteri_tutma": 67.9,
+   "gelir_tutma": 68.2
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 20,
+   "boy": 530699,
+   "musteri_tutma": 66.9,
+   "gelir_tutma": 67.4
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 21,
+   "boy": 530699,
+   "musteri_tutma": 66.4,
+   "gelir_tutma": 66.2
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 22,
+   "boy": 530699,
+   "musteri_tutma": 65.2,
+   "gelir_tutma": 65.1
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 23,
+   "boy": 530699,
+   "musteri_tutma": 64.3,
+   "gelir_tutma": 64.3
+  },
+  {
+   "cohort": "2015-01",
+   "yas": 24,
+   "boy": 530699,
+   "musteri_tutma": 63.6,
+   "gelir_tutma": 63.5
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 0,
+   "boy": 48359,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 1,
+   "boy": 48359,
+   "musteri_tutma": 86.2,
+   "gelir_tutma": 92.2
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 2,
+   "boy": 48359,
+   "musteri_tutma": 80.6,
+   "gelir_tutma": 86.5
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 3,
+   "boy": 48359,
+   "musteri_tutma": 77.5,
+   "gelir_tutma": 83.7
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 4,
+   "boy": 48359,
+   "musteri_tutma": 75.2,
+   "gelir_tutma": 81.4
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 5,
+   "boy": 48359,
+   "musteri_tutma": 73.9,
+   "gelir_tutma": 80.1
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 6,
+   "boy": 48359,
+   "musteri_tutma": 71.2,
+   "gelir_tutma": 77.3
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 7,
+   "boy": 48359,
+   "musteri_tutma": 68.8,
+   "gelir_tutma": 74.5
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 8,
+   "boy": 48359,
+   "musteri_tutma": 67.3,
+   "gelir_tutma": 72.7
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 9,
+   "boy": 48359,
+   "musteri_tutma": 66.2,
+   "gelir_tutma": 71.1
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 10,
+   "boy": 48359,
+   "musteri_tutma": 65.4,
+   "gelir_tutma": 69.7
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 11,
+   "boy": 48359,
+   "musteri_tutma": 64.7,
+   "gelir_tutma": 69.2
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 12,
+   "boy": 48359,
+   "musteri_tutma": 63.2,
+   "gelir_tutma": 68.8
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 13,
+   "boy": 48359,
+   "musteri_tutma": 56.0,
+   "gelir_tutma": 60.7
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 14,
+   "boy": 48359,
+   "musteri_tutma": 52.0,
+   "gelir_tutma": 57.1
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 15,
+   "boy": 48359,
+   "musteri_tutma": 50.3,
+   "gelir_tutma": 55.3
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 16,
+   "boy": 48359,
+   "musteri_tutma": 50.0,
+   "gelir_tutma": 54.9
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 17,
+   "boy": 48359,
+   "musteri_tutma": 52.4,
+   "gelir_tutma": 56.2
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 18,
+   "boy": 48359,
+   "musteri_tutma": 53.1,
+   "gelir_tutma": 57.7
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 19,
+   "boy": 48359,
+   "musteri_tutma": 52.3,
+   "gelir_tutma": 57.5
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 20,
+   "boy": 48359,
+   "musteri_tutma": 52.1,
+   "gelir_tutma": 56.2
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 21,
+   "boy": 48359,
+   "musteri_tutma": 50.9,
+   "gelir_tutma": 55.4
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 22,
+   "boy": 48359,
+   "musteri_tutma": 50.4,
+   "gelir_tutma": 55.2
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 23,
+   "boy": 48359,
+   "musteri_tutma": 50.3,
+   "gelir_tutma": 55.1
+  },
+  {
+   "cohort": "2015-02",
+   "yas": 24,
+   "boy": 48359,
+   "musteri_tutma": 49.5,
+   "gelir_tutma": 53.7
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 0,
+   "boy": 119125,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 1,
+   "boy": 119125,
+   "musteri_tutma": 92.4,
+   "gelir_tutma": 98.0
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 2,
+   "boy": 119125,
+   "musteri_tutma": 86.6,
+   "gelir_tutma": 93.5
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 3,
+   "boy": 119125,
+   "musteri_tutma": 85.4,
+   "gelir_tutma": 90.5
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 4,
+   "boy": 119125,
+   "musteri_tutma": 84.2,
+   "gelir_tutma": 89.2
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 5,
+   "boy": 119125,
+   "musteri_tutma": 83.0,
+   "gelir_tutma": 89.9
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 6,
+   "boy": 119125,
+   "musteri_tutma": 81.3,
+   "gelir_tutma": 86.1
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 7,
+   "boy": 119125,
+   "musteri_tutma": 79.6,
+   "gelir_tutma": 86.2
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 8,
+   "boy": 119125,
+   "musteri_tutma": 78.3,
+   "gelir_tutma": 84.8
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 9,
+   "boy": 119125,
+   "musteri_tutma": 77.4,
+   "gelir_tutma": 83.5
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 10,
+   "boy": 119125,
+   "musteri_tutma": 76.3,
+   "gelir_tutma": 82.4
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 11,
+   "boy": 119125,
+   "musteri_tutma": 75.5,
+   "gelir_tutma": 81.4
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 12,
+   "boy": 119125,
+   "musteri_tutma": 72.5,
+   "gelir_tutma": 78.6
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 13,
+   "boy": 119125,
+   "musteri_tutma": 70.3,
+   "gelir_tutma": 76.5
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 14,
+   "boy": 119125,
+   "musteri_tutma": 68.1,
+   "gelir_tutma": 74.5
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 15,
+   "boy": 119125,
+   "musteri_tutma": 67.3,
+   "gelir_tutma": 73.5
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 16,
+   "boy": 119125,
+   "musteri_tutma": 68.0,
+   "gelir_tutma": 73.9
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 17,
+   "boy": 119125,
+   "musteri_tutma": 67.9,
+   "gelir_tutma": 73.9
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 18,
+   "boy": 119125,
+   "musteri_tutma": 67.1,
+   "gelir_tutma": 73.2
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 19,
+   "boy": 119125,
+   "musteri_tutma": 66.8,
+   "gelir_tutma": 72.3
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 20,
+   "boy": 119125,
+   "musteri_tutma": 65.6,
+   "gelir_tutma": 71.3
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 21,
+   "boy": 119125,
+   "musteri_tutma": 64.7,
+   "gelir_tutma": 70.6
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 22,
+   "boy": 119125,
+   "musteri_tutma": 64.2,
+   "gelir_tutma": 70.0
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 23,
+   "boy": 119125,
+   "musteri_tutma": 63.6,
+   "gelir_tutma": 69.1
+  },
+  {
+   "cohort": "2015-03",
+   "yas": 24,
+   "boy": 119125,
+   "musteri_tutma": 62.3,
+   "gelir_tutma": 67.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 0,
+   "boy": 47995,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 1,
+   "boy": 47995,
+   "musteri_tutma": 75.6,
+   "gelir_tutma": 92.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 2,
+   "boy": 47995,
+   "musteri_tutma": 70.4,
+   "gelir_tutma": 86.1
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 3,
+   "boy": 47995,
+   "musteri_tutma": 67.4,
+   "gelir_tutma": 82.6
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 4,
+   "boy": 47995,
+   "musteri_tutma": 64.5,
+   "gelir_tutma": 78.8
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 5,
+   "boy": 47995,
+   "musteri_tutma": 63.7,
+   "gelir_tutma": 77.4
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 6,
+   "boy": 47995,
+   "musteri_tutma": 57.3,
+   "gelir_tutma": 69.4
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 7,
+   "boy": 47995,
+   "musteri_tutma": 54.0,
+   "gelir_tutma": 65.1
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 8,
+   "boy": 47995,
+   "musteri_tutma": 53.2,
+   "gelir_tutma": 63.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 9,
+   "boy": 47995,
+   "musteri_tutma": 52.5,
+   "gelir_tutma": 62.8
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 10,
+   "boy": 47995,
+   "musteri_tutma": 52.1,
+   "gelir_tutma": 62.2
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 11,
+   "boy": 47995,
+   "musteri_tutma": 53.0,
+   "gelir_tutma": 63.4
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 12,
+   "boy": 47995,
+   "musteri_tutma": 49.3,
+   "gelir_tutma": 60.2
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 13,
+   "boy": 47995,
+   "musteri_tutma": 46.1,
+   "gelir_tutma": 56.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 14,
+   "boy": 47995,
+   "musteri_tutma": 45.6,
+   "gelir_tutma": 56.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 15,
+   "boy": 47995,
+   "musteri_tutma": 47.0,
+   "gelir_tutma": 57.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 16,
+   "boy": 47995,
+   "musteri_tutma": 47.5,
+   "gelir_tutma": 58.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 17,
+   "boy": 47995,
+   "musteri_tutma": 43.0,
+   "gelir_tutma": 53.2
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 18,
+   "boy": 47995,
+   "musteri_tutma": 43.2,
+   "gelir_tutma": 52.3
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 19,
+   "boy": 47995,
+   "musteri_tutma": 42.3,
+   "gelir_tutma": 51.7
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 20,
+   "boy": 47995,
+   "musteri_tutma": 45.7,
+   "gelir_tutma": 56.8
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 21,
+   "boy": 47995,
+   "musteri_tutma": 41.3,
+   "gelir_tutma": 50.9
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 22,
+   "boy": 47995,
+   "musteri_tutma": 40.9,
+   "gelir_tutma": 50.0
+  },
+  {
+   "cohort": "2015-04",
+   "yas": 23,
+   "boy": 47995,
+   "musteri_tutma": 39.7,
+   "gelir_tutma": 48.2
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 0,
+   "boy": 44839,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 1,
+   "boy": 44839,
+   "musteri_tutma": 71.2,
+   "gelir_tutma": 92.1
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 2,
+   "boy": 44839,
+   "musteri_tutma": 65.3,
+   "gelir_tutma": 85.6
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 3,
+   "boy": 44839,
+   "musteri_tutma": 63.0,
+   "gelir_tutma": 82.3
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 4,
+   "boy": 44839,
+   "musteri_tutma": 61.6,
+   "gelir_tutma": 80.0
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 5,
+   "boy": 44839,
+   "musteri_tutma": 61.0,
+   "gelir_tutma": 79.1
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 6,
+   "boy": 44839,
+   "musteri_tutma": 57.1,
+   "gelir_tutma": 74.1
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 7,
+   "boy": 44839,
+   "musteri_tutma": 54.8,
+   "gelir_tutma": 70.5
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 8,
+   "boy": 44839,
+   "musteri_tutma": 54.0,
+   "gelir_tutma": 69.5
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 9,
+   "boy": 44839,
+   "musteri_tutma": 53.6,
+   "gelir_tutma": 68.8
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 10,
+   "boy": 44839,
+   "musteri_tutma": 50.4,
+   "gelir_tutma": 64.2
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 11,
+   "boy": 44839,
+   "musteri_tutma": 49.9,
+   "gelir_tutma": 64.1
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 12,
+   "boy": 44839,
+   "musteri_tutma": 48.1,
+   "gelir_tutma": 63.0
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 13,
+   "boy": 44839,
+   "musteri_tutma": 45.0,
+   "gelir_tutma": 59.3
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 14,
+   "boy": 44839,
+   "musteri_tutma": 44.2,
+   "gelir_tutma": 57.8
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 15,
+   "boy": 44839,
+   "musteri_tutma": 44.5,
+   "gelir_tutma": 58.7
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 16,
+   "boy": 44839,
+   "musteri_tutma": 44.1,
+   "gelir_tutma": 58.5
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 17,
+   "boy": 44839,
+   "musteri_tutma": 44.5,
+   "gelir_tutma": 57.8
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 18,
+   "boy": 44839,
+   "musteri_tutma": 43.7,
+   "gelir_tutma": 57.2
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 19,
+   "boy": 44839,
+   "musteri_tutma": 43.1,
+   "gelir_tutma": 56.9
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 20,
+   "boy": 44839,
+   "musteri_tutma": 42.5,
+   "gelir_tutma": 56.2
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 21,
+   "boy": 44839,
+   "musteri_tutma": 42.0,
+   "gelir_tutma": 55.0
+  },
+  {
+   "cohort": "2015-05",
+   "yas": 22,
+   "boy": 44839,
+   "musteri_tutma": 40.9,
+   "gelir_tutma": 53.3
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 0,
+   "boy": 40088,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 1,
+   "boy": 40088,
+   "musteri_tutma": 75.9,
+   "gelir_tutma": 93.2
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 2,
+   "boy": 40088,
+   "musteri_tutma": 71.3,
+   "gelir_tutma": 88.4
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 3,
+   "boy": 40088,
+   "musteri_tutma": 66.8,
+   "gelir_tutma": 82.1
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 4,
+   "boy": 40088,
+   "musteri_tutma": 62.6,
+   "gelir_tutma": 76.5
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 5,
+   "boy": 40088,
+   "musteri_tutma": 61.4,
+   "gelir_tutma": 74.7
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 6,
+   "boy": 40088,
+   "musteri_tutma": 58.3,
+   "gelir_tutma": 70.8
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 7,
+   "boy": 40088,
+   "musteri_tutma": 55.8,
+   "gelir_tutma": 67.8
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 8,
+   "boy": 40088,
+   "musteri_tutma": 55.0,
+   "gelir_tutma": 66.6
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 9,
+   "boy": 40088,
+   "musteri_tutma": 53.3,
+   "gelir_tutma": 64.3
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 10,
+   "boy": 40088,
+   "musteri_tutma": 52.5,
+   "gelir_tutma": 63.8
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 11,
+   "boy": 40088,
+   "musteri_tutma": 52.0,
+   "gelir_tutma": 63.4
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 12,
+   "boy": 40088,
+   "musteri_tutma": 50.9,
+   "gelir_tutma": 62.9
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 13,
+   "boy": 40088,
+   "musteri_tutma": 50.6,
+   "gelir_tutma": 61.7
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 14,
+   "boy": 40088,
+   "musteri_tutma": 48.3,
+   "gelir_tutma": 59.9
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 15,
+   "boy": 40088,
+   "musteri_tutma": 46.2,
+   "gelir_tutma": 57.5
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 16,
+   "boy": 40088,
+   "musteri_tutma": 46.5,
+   "gelir_tutma": 56.7
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 17,
+   "boy": 40088,
+   "musteri_tutma": 45.7,
+   "gelir_tutma": 56.1
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 18,
+   "boy": 40088,
+   "musteri_tutma": 46.6,
+   "gelir_tutma": 57.8
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 19,
+   "boy": 40088,
+   "musteri_tutma": 44.8,
+   "gelir_tutma": 55.5
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 20,
+   "boy": 40088,
+   "musteri_tutma": 43.8,
+   "gelir_tutma": 53.7
+  },
+  {
+   "cohort": "2015-06",
+   "yas": 21,
+   "boy": 40088,
+   "musteri_tutma": 42.5,
+   "gelir_tutma": 51.8
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 0,
+   "boy": 62170,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 1,
+   "boy": 62170,
+   "musteri_tutma": 77.3,
+   "gelir_tutma": 96.8
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 2,
+   "boy": 62170,
+   "musteri_tutma": 72.0,
+   "gelir_tutma": 91.0
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 3,
+   "boy": 62170,
+   "musteri_tutma": 69.7,
+   "gelir_tutma": 87.5
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 4,
+   "boy": 62170,
+   "musteri_tutma": 68.7,
+   "gelir_tutma": 85.7
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 5,
+   "boy": 62170,
+   "musteri_tutma": 67.9,
+   "gelir_tutma": 84.2
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 6,
+   "boy": 62170,
+   "musteri_tutma": 65.9,
+   "gelir_tutma": 81.5
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 7,
+   "boy": 62170,
+   "musteri_tutma": 64.3,
+   "gelir_tutma": 79.2
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 8,
+   "boy": 62170,
+   "musteri_tutma": 62.0,
+   "gelir_tutma": 75.7
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 9,
+   "boy": 62170,
+   "musteri_tutma": 61.5,
+   "gelir_tutma": 75.4
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 10,
+   "boy": 62170,
+   "musteri_tutma": 60.9,
+   "gelir_tutma": 74.7
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 11,
+   "boy": 62170,
+   "musteri_tutma": 60.7,
+   "gelir_tutma": 74.3
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 12,
+   "boy": 62170,
+   "musteri_tutma": 61.4,
+   "gelir_tutma": 75.2
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 13,
+   "boy": 62170,
+   "musteri_tutma": 59.9,
+   "gelir_tutma": 73.6
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 14,
+   "boy": 62170,
+   "musteri_tutma": 58.3,
+   "gelir_tutma": 72.0
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 15,
+   "boy": 62170,
+   "musteri_tutma": 58.1,
+   "gelir_tutma": 71.1
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 16,
+   "boy": 62170,
+   "musteri_tutma": 58.2,
+   "gelir_tutma": 71.5
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 17,
+   "boy": 62170,
+   "musteri_tutma": 57.0,
+   "gelir_tutma": 70.1
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 18,
+   "boy": 62170,
+   "musteri_tutma": 56.6,
+   "gelir_tutma": 69.8
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 19,
+   "boy": 62170,
+   "musteri_tutma": 55.9,
+   "gelir_tutma": 68.5
+  },
+  {
+   "cohort": "2015-07",
+   "yas": 20,
+   "boy": 62170,
+   "musteri_tutma": 54.4,
+   "gelir_tutma": 66.5
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 0,
+   "boy": 73661,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 1,
+   "boy": 73661,
+   "musteri_tutma": 71.5,
+   "gelir_tutma": 93.9
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 2,
+   "boy": 73661,
+   "musteri_tutma": 65.7,
+   "gelir_tutma": 89.0
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 3,
+   "boy": 73661,
+   "musteri_tutma": 63.7,
+   "gelir_tutma": 86.0
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 4,
+   "boy": 73661,
+   "musteri_tutma": 62.3,
+   "gelir_tutma": 83.3
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 5,
+   "boy": 73661,
+   "musteri_tutma": 61.5,
+   "gelir_tutma": 82.0
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 6,
+   "boy": 73661,
+   "musteri_tutma": 60.2,
+   "gelir_tutma": 80.2
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 7,
+   "boy": 73661,
+   "musteri_tutma": 56.8,
+   "gelir_tutma": 74.7
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 8,
+   "boy": 73661,
+   "musteri_tutma": 56.1,
+   "gelir_tutma": 73.9
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 9,
+   "boy": 73661,
+   "musteri_tutma": 55.3,
+   "gelir_tutma": 72.9
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 10,
+   "boy": 73661,
+   "musteri_tutma": 54.9,
+   "gelir_tutma": 72.2
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 11,
+   "boy": 73661,
+   "musteri_tutma": 57.1,
+   "gelir_tutma": 74.9
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 12,
+   "boy": 73661,
+   "musteri_tutma": 56.3,
+   "gelir_tutma": 74.2
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 13,
+   "boy": 73661,
+   "musteri_tutma": 54.7,
+   "gelir_tutma": 72.4
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 14,
+   "boy": 73661,
+   "musteri_tutma": 53.5,
+   "gelir_tutma": 70.1
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 15,
+   "boy": 73661,
+   "musteri_tutma": 54.5,
+   "gelir_tutma": 72.4
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 16,
+   "boy": 73661,
+   "musteri_tutma": 51.9,
+   "gelir_tutma": 68.5
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 17,
+   "boy": 73661,
+   "musteri_tutma": 51.6,
+   "gelir_tutma": 68.1
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 18,
+   "boy": 73661,
+   "musteri_tutma": 51.2,
+   "gelir_tutma": 67.2
+  },
+  {
+   "cohort": "2015-08",
+   "yas": 19,
+   "boy": 73661,
+   "musteri_tutma": 49.9,
+   "gelir_tutma": 65.2
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 0,
+   "boy": 72717,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 1,
+   "boy": 72717,
+   "musteri_tutma": 65.7,
+   "gelir_tutma": 96.4
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 2,
+   "boy": 72717,
+   "musteri_tutma": 62.1,
+   "gelir_tutma": 91.6
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 3,
+   "boy": 72717,
+   "musteri_tutma": 60.3,
+   "gelir_tutma": 87.3
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 4,
+   "boy": 72717,
+   "musteri_tutma": 58.4,
+   "gelir_tutma": 85.0
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 5,
+   "boy": 72717,
+   "musteri_tutma": 57.6,
+   "gelir_tutma": 83.7
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 6,
+   "boy": 72717,
+   "musteri_tutma": 54.1,
+   "gelir_tutma": 77.8
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 7,
+   "boy": 72717,
+   "musteri_tutma": 52.7,
+   "gelir_tutma": 75.9
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 8,
+   "boy": 72717,
+   "musteri_tutma": 52.0,
+   "gelir_tutma": 74.9
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 9,
+   "boy": 72717,
+   "musteri_tutma": 51.7,
+   "gelir_tutma": 74.2
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 10,
+   "boy": 72717,
+   "musteri_tutma": 52.9,
+   "gelir_tutma": 75.2
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 11,
+   "boy": 72717,
+   "musteri_tutma": 53.1,
+   "gelir_tutma": 76.0
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 12,
+   "boy": 72717,
+   "musteri_tutma": 52.5,
+   "gelir_tutma": 75.9
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 13,
+   "boy": 72717,
+   "musteri_tutma": 51.4,
+   "gelir_tutma": 73.4
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 14,
+   "boy": 72717,
+   "musteri_tutma": 49.6,
+   "gelir_tutma": 71.2
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 15,
+   "boy": 72717,
+   "musteri_tutma": 49.1,
+   "gelir_tutma": 70.7
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 16,
+   "boy": 72717,
+   "musteri_tutma": 48.8,
+   "gelir_tutma": 70.3
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 17,
+   "boy": 72717,
+   "musteri_tutma": 48.3,
+   "gelir_tutma": 69.1
+  },
+  {
+   "cohort": "2015-09",
+   "yas": 18,
+   "boy": 72717,
+   "musteri_tutma": 47.2,
+   "gelir_tutma": 67.3
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 0,
+   "boy": 85187,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 1,
+   "boy": 85187,
+   "musteri_tutma": 68.7,
+   "gelir_tutma": 97.1
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 2,
+   "boy": 85187,
+   "musteri_tutma": 64.9,
+   "gelir_tutma": 91.4
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 3,
+   "boy": 85187,
+   "musteri_tutma": 63.1,
+   "gelir_tutma": 88.3
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 4,
+   "boy": 85187,
+   "musteri_tutma": 62.0,
+   "gelir_tutma": 86.4
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 5,
+   "boy": 85187,
+   "musteri_tutma": 59.5,
+   "gelir_tutma": 82.1
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 6,
+   "boy": 85187,
+   "musteri_tutma": 58.2,
+   "gelir_tutma": 80.2
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 7,
+   "boy": 85187,
+   "musteri_tutma": 57.0,
+   "gelir_tutma": 78.3
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 8,
+   "boy": 85187,
+   "musteri_tutma": 56.5,
+   "gelir_tutma": 77.5
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 9,
+   "boy": 85187,
+   "musteri_tutma": 57.4,
+   "gelir_tutma": 78.1
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 10,
+   "boy": 85187,
+   "musteri_tutma": 57.4,
+   "gelir_tutma": 78.7
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 11,
+   "boy": 85187,
+   "musteri_tutma": 57.0,
+   "gelir_tutma": 78.5
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 12,
+   "boy": 85187,
+   "musteri_tutma": 56.6,
+   "gelir_tutma": 77.6
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 13,
+   "boy": 85187,
+   "musteri_tutma": 55.0,
+   "gelir_tutma": 75.4
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 14,
+   "boy": 85187,
+   "musteri_tutma": 53.5,
+   "gelir_tutma": 73.5
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 15,
+   "boy": 85187,
+   "musteri_tutma": 53.1,
+   "gelir_tutma": 73.0
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 16,
+   "boy": 85187,
+   "musteri_tutma": 52.6,
+   "gelir_tutma": 72.0
+  },
+  {
+   "cohort": "2015-10",
+   "yas": 17,
+   "boy": 85187,
+   "musteri_tutma": 51.6,
+   "gelir_tutma": 70.4
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 0,
+   "boy": 91312,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 1,
+   "boy": 91312,
+   "musteri_tutma": 60.9,
+   "gelir_tutma": 96.5
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 2,
+   "boy": 91312,
+   "musteri_tutma": 57.5,
+   "gelir_tutma": 91.8
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 3,
+   "boy": 91312,
+   "musteri_tutma": 56.0,
+   "gelir_tutma": 88.9
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 4,
+   "boy": 91312,
+   "musteri_tutma": 52.9,
+   "gelir_tutma": 83.0
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 5,
+   "boy": 91312,
+   "musteri_tutma": 52.1,
+   "gelir_tutma": 81.7
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 6,
+   "boy": 91312,
+   "musteri_tutma": 50.8,
+   "gelir_tutma": 79.7
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 7,
+   "boy": 91312,
+   "musteri_tutma": 49.9,
+   "gelir_tutma": 77.9
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 8,
+   "boy": 91312,
+   "musteri_tutma": 50.8,
+   "gelir_tutma": 78.5
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 9,
+   "boy": 91312,
+   "musteri_tutma": 50.9,
+   "gelir_tutma": 79.1
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 10,
+   "boy": 91312,
+   "musteri_tutma": 50.4,
+   "gelir_tutma": 78.8
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 11,
+   "boy": 91312,
+   "musteri_tutma": 50.4,
+   "gelir_tutma": 78.0
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 12,
+   "boy": 91312,
+   "musteri_tutma": 49.5,
+   "gelir_tutma": 77.1
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 13,
+   "boy": 91312,
+   "musteri_tutma": 48.2,
+   "gelir_tutma": 75.2
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 14,
+   "boy": 91312,
+   "musteri_tutma": 47.1,
+   "gelir_tutma": 73.6
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 15,
+   "boy": 91312,
+   "musteri_tutma": 46.6,
+   "gelir_tutma": 72.3
+  },
+  {
+   "cohort": "2015-11",
+   "yas": 16,
+   "boy": 91312,
+   "musteri_tutma": 45.6,
+   "gelir_tutma": 70.6
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 0,
+   "boy": 89036,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 1,
+   "boy": 89036,
+   "musteri_tutma": 58.4,
+   "gelir_tutma": 96.6
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 2,
+   "boy": 89036,
+   "musteri_tutma": 54.6,
+   "gelir_tutma": 91.2
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 3,
+   "boy": 89036,
+   "musteri_tutma": 49.3,
+   "gelir_tutma": 81.5
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 4,
+   "boy": 89036,
+   "musteri_tutma": 48.1,
+   "gelir_tutma": 79.4
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 5,
+   "boy": 89036,
+   "musteri_tutma": 48.3,
+   "gelir_tutma": 79.5
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 6,
+   "boy": 89036,
+   "musteri_tutma": 47.1,
+   "gelir_tutma": 77.3
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 7,
+   "boy": 89036,
+   "musteri_tutma": 47.8,
+   "gelir_tutma": 77.2
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 8,
+   "boy": 89036,
+   "musteri_tutma": 47.8,
+   "gelir_tutma": 77.8
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 9,
+   "boy": 89036,
+   "musteri_tutma": 47.3,
+   "gelir_tutma": 77.6
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 10,
+   "boy": 89036,
+   "musteri_tutma": 47.3,
+   "gelir_tutma": 76.7
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 11,
+   "boy": 89036,
+   "musteri_tutma": 46.7,
+   "gelir_tutma": 75.8
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 12,
+   "boy": 89036,
+   "musteri_tutma": 46.0,
+   "gelir_tutma": 75.2
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 13,
+   "boy": 89036,
+   "musteri_tutma": 44.6,
+   "gelir_tutma": 72.9
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 14,
+   "boy": 89036,
+   "musteri_tutma": 43.2,
+   "gelir_tutma": 69.7
+  },
+  {
+   "cohort": "2015-12",
+   "yas": 15,
+   "boy": 89036,
+   "musteri_tutma": 42.1,
+   "gelir_tutma": 67.6
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 0,
+   "boy": 84037,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 1,
+   "boy": 84037,
+   "musteri_tutma": 80.0,
+   "gelir_tutma": 93.7
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 2,
+   "boy": 84037,
+   "musteri_tutma": 67.7,
+   "gelir_tutma": 79.5
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 3,
+   "boy": 84037,
+   "musteri_tutma": 65.5,
+   "gelir_tutma": 76.9
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 4,
+   "boy": 84037,
+   "musteri_tutma": 64.7,
+   "gelir_tutma": 75.7
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 5,
+   "boy": 84037,
+   "musteri_tutma": 65.1,
+   "gelir_tutma": 75.9
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 6,
+   "boy": 84037,
+   "musteri_tutma": 70.3,
+   "gelir_tutma": 80.7
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 7,
+   "boy": 84037,
+   "musteri_tutma": 69.4,
+   "gelir_tutma": 80.0
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 8,
+   "boy": 84037,
+   "musteri_tutma": 68.4,
+   "gelir_tutma": 79.2
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 9,
+   "boy": 84037,
+   "musteri_tutma": 67.8,
+   "gelir_tutma": 77.9
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 10,
+   "boy": 84037,
+   "musteri_tutma": 66.7,
+   "gelir_tutma": 76.9
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 11,
+   "boy": 84037,
+   "musteri_tutma": 65.3,
+   "gelir_tutma": 75.5
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 12,
+   "boy": 84037,
+   "musteri_tutma": 60.8,
+   "gelir_tutma": 71.1
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 13,
+   "boy": 84037,
+   "musteri_tutma": 58.1,
+   "gelir_tutma": 67.7
+  },
+  {
+   "cohort": "2016-01",
+   "yas": 14,
+   "boy": 84037,
+   "musteri_tutma": 55.0,
+   "gelir_tutma": 63.9
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 0,
+   "boy": 69804,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 1,
+   "boy": 69804,
+   "musteri_tutma": 75.8,
+   "gelir_tutma": 88.3
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 2,
+   "boy": 69804,
+   "musteri_tutma": 70.9,
+   "gelir_tutma": 83.0
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 3,
+   "boy": 69804,
+   "musteri_tutma": 68.7,
+   "gelir_tutma": 80.0
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 4,
+   "boy": 69804,
+   "musteri_tutma": 67.4,
+   "gelir_tutma": 78.3
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 5,
+   "boy": 69804,
+   "musteri_tutma": 70.3,
+   "gelir_tutma": 80.4
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 6,
+   "boy": 69804,
+   "musteri_tutma": 69.1,
+   "gelir_tutma": 79.6
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 7,
+   "boy": 69804,
+   "musteri_tutma": 67.5,
+   "gelir_tutma": 78.0
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 8,
+   "boy": 69804,
+   "musteri_tutma": 66.7,
+   "gelir_tutma": 76.4
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 9,
+   "boy": 69804,
+   "musteri_tutma": 65.7,
+   "gelir_tutma": 75.4
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 10,
+   "boy": 69804,
+   "musteri_tutma": 64.6,
+   "gelir_tutma": 74.3
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 11,
+   "boy": 69804,
+   "musteri_tutma": 63.5,
+   "gelir_tutma": 73.1
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 12,
+   "boy": 69804,
+   "musteri_tutma": 59.6,
+   "gelir_tutma": 69.2
+  },
+  {
+   "cohort": "2016-02",
+   "yas": 13,
+   "boy": 69804,
+   "musteri_tutma": 55.4,
+   "gelir_tutma": 64.2
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 0,
+   "boy": 57125,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 1,
+   "boy": 57125,
+   "musteri_tutma": 75.9,
+   "gelir_tutma": 88.7
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 2,
+   "boy": 57125,
+   "musteri_tutma": 66.9,
+   "gelir_tutma": 79.0
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 3,
+   "boy": 57125,
+   "musteri_tutma": 64.5,
+   "gelir_tutma": 75.8
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 4,
+   "boy": 57125,
+   "musteri_tutma": 69.5,
+   "gelir_tutma": 79.7
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 5,
+   "boy": 57125,
+   "musteri_tutma": 68.9,
+   "gelir_tutma": 79.7
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 6,
+   "boy": 57125,
+   "musteri_tutma": 66.5,
+   "gelir_tutma": 77.1
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 7,
+   "boy": 57125,
+   "musteri_tutma": 65.1,
+   "gelir_tutma": 74.7
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 8,
+   "boy": 57125,
+   "musteri_tutma": 63.8,
+   "gelir_tutma": 73.4
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 9,
+   "boy": 57125,
+   "musteri_tutma": 63.2,
+   "gelir_tutma": 73.0
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 10,
+   "boy": 57125,
+   "musteri_tutma": 61.9,
+   "gelir_tutma": 71.4
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 11,
+   "boy": 57125,
+   "musteri_tutma": 60.4,
+   "gelir_tutma": 69.4
+  },
+  {
+   "cohort": "2016-03",
+   "yas": 12,
+   "boy": 57125,
+   "musteri_tutma": 55.1,
+   "gelir_tutma": 63.8
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 0,
+   "boy": 37710,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 1,
+   "boy": 37710,
+   "musteri_tutma": 65.3,
+   "gelir_tutma": 85.7
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 2,
+   "boy": 37710,
+   "musteri_tutma": 61.2,
+   "gelir_tutma": 79.7
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 3,
+   "boy": 37710,
+   "musteri_tutma": 60.4,
+   "gelir_tutma": 77.5
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 4,
+   "boy": 37710,
+   "musteri_tutma": 59.3,
+   "gelir_tutma": 77.0
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 5,
+   "boy": 37710,
+   "musteri_tutma": 58.3,
+   "gelir_tutma": 76.1
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 6,
+   "boy": 37710,
+   "musteri_tutma": 56.9,
+   "gelir_tutma": 73.3
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 7,
+   "boy": 37710,
+   "musteri_tutma": 55.0,
+   "gelir_tutma": 70.9
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 8,
+   "boy": 37710,
+   "musteri_tutma": 54.1,
+   "gelir_tutma": 69.9
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 9,
+   "boy": 37710,
+   "musteri_tutma": 53.5,
+   "gelir_tutma": 69.1
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 10,
+   "boy": 37710,
+   "musteri_tutma": 52.7,
+   "gelir_tutma": 67.4
+  },
+  {
+   "cohort": "2016-04",
+   "yas": 11,
+   "boy": 37710,
+   "musteri_tutma": 50.9,
+   "gelir_tutma": 64.7
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 0,
+   "boy": 41065,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 1,
+   "boy": 41065,
+   "musteri_tutma": 76.0,
+   "gelir_tutma": 90.2
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 2,
+   "boy": 41065,
+   "musteri_tutma": 72.2,
+   "gelir_tutma": 83.5
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 3,
+   "boy": 41065,
+   "musteri_tutma": 70.1,
+   "gelir_tutma": 82.5
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 4,
+   "boy": 41065,
+   "musteri_tutma": 68.3,
+   "gelir_tutma": 80.3
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 5,
+   "boy": 41065,
+   "musteri_tutma": 67.5,
+   "gelir_tutma": 78.3
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 6,
+   "boy": 41065,
+   "musteri_tutma": 65.3,
+   "gelir_tutma": 76.1
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 7,
+   "boy": 41065,
+   "musteri_tutma": 64.0,
+   "gelir_tutma": 74.5
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 8,
+   "boy": 41065,
+   "musteri_tutma": 63.1,
+   "gelir_tutma": 73.3
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 9,
+   "boy": 41065,
+   "musteri_tutma": 62.3,
+   "gelir_tutma": 71.9
+  },
+  {
+   "cohort": "2016-05",
+   "yas": 10,
+   "boy": 41065,
+   "musteri_tutma": 60.8,
+   "gelir_tutma": 69.7
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 0,
+   "boy": 51495,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 1,
+   "boy": 51495,
+   "musteri_tutma": 67.2,
+   "gelir_tutma": 89.0
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 2,
+   "boy": 51495,
+   "musteri_tutma": 64.2,
+   "gelir_tutma": 85.8
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 3,
+   "boy": 51495,
+   "musteri_tutma": 62.5,
+   "gelir_tutma": 83.8
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 4,
+   "boy": 51495,
+   "musteri_tutma": 61.9,
+   "gelir_tutma": 81.5
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 5,
+   "boy": 51495,
+   "musteri_tutma": 60.8,
+   "gelir_tutma": 80.1
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 6,
+   "boy": 51495,
+   "musteri_tutma": 59.2,
+   "gelir_tutma": 78.3
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 7,
+   "boy": 51495,
+   "musteri_tutma": 58.3,
+   "gelir_tutma": 77.0
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 8,
+   "boy": 51495,
+   "musteri_tutma": 57.4,
+   "gelir_tutma": 75.2
+  },
+  {
+   "cohort": "2016-06",
+   "yas": 9,
+   "boy": 51495,
+   "musteri_tutma": 56.1,
+   "gelir_tutma": 73.0
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 0,
+   "boy": 51744,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 1,
+   "boy": 51744,
+   "musteri_tutma": 85.7,
+   "gelir_tutma": 92.1
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 2,
+   "boy": 51744,
+   "musteri_tutma": 82.6,
+   "gelir_tutma": 88.7
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 3,
+   "boy": 51744,
+   "musteri_tutma": 80.7,
+   "gelir_tutma": 86.0
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 4,
+   "boy": 51744,
+   "musteri_tutma": 78.7,
+   "gelir_tutma": 83.7
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 5,
+   "boy": 51744,
+   "musteri_tutma": 77.5,
+   "gelir_tutma": 82.3
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 6,
+   "boy": 51744,
+   "musteri_tutma": 75.9,
+   "gelir_tutma": 80.6
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 7,
+   "boy": 51744,
+   "musteri_tutma": 74.4,
+   "gelir_tutma": 78.4
+  },
+  {
+   "cohort": "2016-07",
+   "yas": 8,
+   "boy": 51744,
+   "musteri_tutma": 72.3,
+   "gelir_tutma": 75.8
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 0,
+   "boy": 66040,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 1,
+   "boy": 66040,
+   "musteri_tutma": 62.2,
+   "gelir_tutma": 92.3
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 2,
+   "boy": 66040,
+   "musteri_tutma": 59.2,
+   "gelir_tutma": 87.3
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 3,
+   "boy": 66040,
+   "musteri_tutma": 56.7,
+   "gelir_tutma": 84.3
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 4,
+   "boy": 66040,
+   "musteri_tutma": 55.1,
+   "gelir_tutma": 82.5
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 5,
+   "boy": 66040,
+   "musteri_tutma": 54.3,
+   "gelir_tutma": 81.1
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 6,
+   "boy": 66040,
+   "musteri_tutma": 53.0,
+   "gelir_tutma": 78.6
+  },
+  {
+   "cohort": "2016-08",
+   "yas": 7,
+   "boy": 66040,
+   "musteri_tutma": 51.2,
+   "gelir_tutma": 75.4
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 0,
+   "boy": 32840,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 1,
+   "boy": 32840,
+   "musteri_tutma": 84.2,
+   "gelir_tutma": 87.4
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 2,
+   "boy": 32840,
+   "musteri_tutma": 80.0,
+   "gelir_tutma": 82.2
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 3,
+   "boy": 32840,
+   "musteri_tutma": 77.0,
+   "gelir_tutma": 79.2
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 4,
+   "boy": 32840,
+   "musteri_tutma": 74.8,
+   "gelir_tutma": 76.8
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 5,
+   "boy": 32840,
+   "musteri_tutma": 73.1,
+   "gelir_tutma": 74.1
+  },
+  {
+   "cohort": "2016-09",
+   "yas": 6,
+   "boy": 32840,
+   "musteri_tutma": 69.3,
+   "gelir_tutma": 70.2
+  },
+  {
+   "cohort": "2016-10",
+   "yas": 0,
+   "boy": 81329,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-10",
+   "yas": 1,
+   "boy": 81329,
+   "musteri_tutma": 38.0,
+   "gelir_tutma": 94.0
+  },
+  {
+   "cohort": "2016-10",
+   "yas": 2,
+   "boy": 81329,
+   "musteri_tutma": 36.0,
+   "gelir_tutma": 89.4
+  },
+  {
+   "cohort": "2016-10",
+   "yas": 3,
+   "boy": 81329,
+   "musteri_tutma": 35.0,
+   "gelir_tutma": 86.6
+  },
+  {
+   "cohort": "2016-10",
+   "yas": 4,
+   "boy": 81329,
+   "musteri_tutma": 34.0,
+   "gelir_tutma": 83.0
+  },
+  {
+   "cohort": "2016-10",
+   "yas": 5,
+   "boy": 81329,
+   "musteri_tutma": 32.9,
+   "gelir_tutma": 79.7
+  },
+  {
+   "cohort": "2016-11",
+   "yas": 0,
+   "boy": 59474,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-11",
+   "yas": 1,
+   "boy": 59474,
+   "musteri_tutma": 54.1,
+   "gelir_tutma": 96.0
+  },
+  {
+   "cohort": "2016-11",
+   "yas": 2,
+   "boy": 59474,
+   "musteri_tutma": 51.8,
+   "gelir_tutma": 92.1
+  },
+  {
+   "cohort": "2016-11",
+   "yas": 3,
+   "boy": 59474,
+   "musteri_tutma": 50.3,
+   "gelir_tutma": 88.5
+  },
+  {
+   "cohort": "2016-11",
+   "yas": 4,
+   "boy": 59474,
+   "musteri_tutma": 48.3,
+   "gelir_tutma": 84.3
+  },
+  {
+   "cohort": "2016-12",
+   "yas": 0,
+   "boy": 43055,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2016-12",
+   "yas": 1,
+   "boy": 43055,
+   "musteri_tutma": 81.7,
+   "gelir_tutma": 83.7
+  },
+  {
+   "cohort": "2016-12",
+   "yas": 2,
+   "boy": 43055,
+   "musteri_tutma": 78.2,
+   "gelir_tutma": 79.1
+  },
+  {
+   "cohort": "2016-12",
+   "yas": 3,
+   "boy": 43055,
+   "musteri_tutma": 74.1,
+   "gelir_tutma": 73.9
+  },
+  {
+   "cohort": "2017-01",
+   "yas": 0,
+   "boy": 37037,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2017-01",
+   "yas": 1,
+   "boy": 37037,
+   "musteri_tutma": 87.2,
+   "gelir_tutma": 87.5
+  },
+  {
+   "cohort": "2017-01",
+   "yas": 2,
+   "boy": 37037,
+   "musteri_tutma": 81.0,
+   "gelir_tutma": 80.3
+  },
+  {
+   "cohort": "2017-02",
+   "yas": 0,
+   "boy": 37499,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  },
+  {
+   "cohort": "2017-02",
+   "yas": 1,
+   "boy": 37499,
+   "musteri_tutma": 87.3,
+   "gelir_tutma": 87.2
+  },
+  {
+   "cohort": "2017-03",
+   "yas": 0,
+   "boy": 34876,
+   "musteri_tutma": 100.0,
+   "gelir_tutma": 100.0
+  }
+ ],
+ "deneme": {
+  "deneme_yapan": 868431,
+  "sonradan_odeyen": 104209,
+  "oran": 12.0,
+  "60_gun_icinde": 9.05
+ },
+ "uye_kapsami": {
+  "islemli_musteri": 2425971,
+  "uye_kaydi_yok": 437757,
+  "oran": 18.0
+ }
+}

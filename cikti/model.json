@@ -1,0 +1,392 @@
+{
+ "kesim": "2016-12-01",
+ "ozellik_sayisi": 21,
+ "A": {
+  "dilim": [
+   {
+    "dilim": 1,
+    "oran": 21.69,
+    "lift": 7.7
+   },
+   {
+    "dilim": 2,
+    "oran": 1.38,
+    "lift": 0.49
+   },
+   {
+    "dilim": 3,
+    "oran": 0.01,
+    "lift": 0.01
+   },
+   {
+    "dilim": 4,
+    "oran": 0.32,
+    "lift": 0.11
+   },
+   {
+    "dilim": 5,
+    "oran": 0.58,
+    "lift": 0.21
+   },
+   {
+    "dilim": 6,
+    "oran": 0.23,
+    "lift": 0.08
+   },
+   {
+    "dilim": 7,
+    "oran": 0.21,
+    "lift": 0.07
+   },
+   {
+    "dilim": 8,
+    "oran": 0.43,
+    "lift": 0.15
+   },
+   {
+    "dilim": 9,
+    "oran": 1.16,
+    "lift": 0.41
+   },
+   {
+    "dilim": 10,
+    "oran": 2.15,
+    "lift": 0.76
+   }
+  ],
+  "taban": 2.82,
+  "egitim": 1500000,
+  "egitim_tam": 15712600,
+  "test": 3015049,
+  "egitim_oran": 4.15,
+  "test_oran": 2.82,
+  "sonuc": {
+   "Genel ortalama (temel)": {
+    "auc": null,
+    "pr_auc": 0.0282,
+    "brier": 0.02755
+   },
+   "Oto-yenileme bayragi (temel)": {
+    "auc": 0.8563,
+    "pr_auc": 0.1642,
+    "brier": 0.09861
+   },
+   "Lojistik regresyon": {
+    "auc": 0.8187,
+    "pr_auc": 0.2487,
+    "brier": 0.02396,
+    "ust10": {
+     "oran": 20.73,
+     "lift": 7.36,
+     "yakalanan": 73.6
+    },
+    "ust20": {
+     "oran": 11.38,
+     "lift": 4.04,
+     "yakalanan": 80.8
+    }
+   },
+   "Gradyan artirma": {
+    "auc": 0.835,
+    "pr_auc": 0.2595,
+    "brier": 0.02351,
+    "ust10": {
+     "oran": 21.69,
+     "lift": 7.7,
+     "yakalanan": 77.0
+    },
+    "ust20": {
+     "oran": 11.54,
+     "lift": 4.1,
+     "yakalanan": 81.9
+    }
+   }
+  },
+  "kalibrasyon": [
+   {
+    "tahmin": 0.0,
+    "gerceklesen": 2.13
+   },
+   {
+    "tahmin": 0.01,
+    "gerceklesen": 1.16
+   },
+   {
+    "tahmin": 0.01,
+    "gerceklesen": 0.43
+   },
+   {
+    "tahmin": 0.01,
+    "gerceklesen": 0.21
+   },
+   {
+    "tahmin": 0.01,
+    "gerceklesen": 0.23
+   },
+   {
+    "tahmin": 0.02,
+    "gerceklesen": 0.58
+   },
+   {
+    "tahmin": 0.03,
+    "gerceklesen": 0.32
+   },
+   {
+    "tahmin": 0.07,
+    "gerceklesen": 0.01
+   },
+   {
+    "tahmin": 1.81,
+    "gerceklesen": 1.38
+   },
+   {
+    "tahmin": 24.01,
+    "gerceklesen": 21.69
+   }
+  ],
+  "onem": [
+   {
+    "ozellik": "Odeme yontemi",
+    "onem": 0.05616
+   },
+   {
+    "ozellik": "Oto-yenileme acik",
+    "onem": 0.03538
+   },
+   {
+    "ozellik": "Gecmis islem sayisi",
+    "onem": 0.01671
+   },
+   {
+    "ozellik": "Onceki odemeyle arasi (gun)",
+    "onem": 0.00941
+   },
+   {
+    "ozellik": "Musteri suresi (gun)",
+    "onem": 0.00712
+   },
+   {
+    "ozellik": "Yas",
+    "onem": 0.00338
+   },
+   {
+    "ozellik": "Odemeden bitise gun",
+    "onem": 0.00291
+   },
+   {
+    "ozellik": "Plan uzunlugu (gun)",
+    "onem": 0.00221
+   },
+   {
+    "ozellik": "Iptal islemi payi",
+    "onem": 0.00091
+   },
+   {
+    "ozellik": "Edinim kanali",
+    "onem": 0.00083
+   },
+   {
+    "ozellik": "Cinsiyet",
+    "onem": 0.0002
+   },
+   {
+    "ozellik": "Gecmis deneme sayisi",
+    "onem": 6e-05
+   }
+  ]
+ },
+ "B": {
+  "dilim": [
+   {
+    "dilim": 1,
+    "oran": 45.54,
+    "lift": 3.43
+   },
+   {
+    "dilim": 2,
+    "oran": 42.12,
+    "lift": 3.17
+   },
+   {
+    "dilim": 3,
+    "oran": 24.37,
+    "lift": 1.84
+   },
+   {
+    "dilim": 4,
+    "oran": 14.24,
+    "lift": 1.07
+   },
+   {
+    "dilim": 5,
+    "oran": 6.28,
+    "lift": 0.47
+   },
+   {
+    "dilim": 6,
+    "oran": 0.17,
+    "lift": 0.01
+   },
+   {
+    "dilim": 7,
+    "oran": 0.01,
+    "lift": 0.0
+   },
+   {
+    "dilim": 8,
+    "oran": 0.0,
+    "lift": 0.0
+   },
+   {
+    "dilim": 9,
+    "oran": 0.0,
+    "lift": 0.0
+   },
+   {
+    "dilim": 10,
+    "oran": 0.03,
+    "lift": 0.0
+   }
+  ],
+  "taban": 13.28,
+  "egitim": 1500000,
+  "egitim_tam": 3610241,
+  "test": 639602,
+  "egitim_oran": 17.92,
+  "test_oran": 13.28,
+  "sonuc": {
+   "Genel ortalama (temel)": {
+    "auc": null,
+    "pr_auc": 0.1328,
+    "brier": 0.11731
+   },
+   "Oto-yenileme bayragi (temel)": {
+    "auc": 0.7246,
+    "pr_auc": 0.2326,
+    "brier": 0.33703
+   },
+   "Lojistik regresyon": {
+    "auc": 0.8853,
+    "pr_auc": 0.4509,
+    "brier": 0.08919,
+    "ust10": {
+     "oran": 48.8,
+     "lift": 3.68,
+     "yakalanan": 36.8
+    },
+    "ust20": {
+     "oran": 43.59,
+     "lift": 3.28,
+     "yakalanan": 65.7
+    }
+   },
+   "Gradyan artirma": {
+    "auc": 0.8789,
+    "pr_auc": 0.3888,
+    "brier": 0.09549,
+    "ust10": {
+     "oran": 45.54,
+     "lift": 3.43,
+     "yakalanan": 34.3
+    },
+    "ust20": {
+     "oran": 43.83,
+     "lift": 3.3,
+     "yakalanan": 66.0
+    }
+   }
+  },
+  "kalibrasyon": [
+   {
+    "tahmin": 0.01,
+    "gerceklesen": 0.03
+   },
+   {
+    "tahmin": 0.03,
+    "gerceklesen": 0.0
+   },
+   {
+    "tahmin": 0.06,
+    "gerceklesen": 0.0
+   },
+   {
+    "tahmin": 0.13,
+    "gerceklesen": 0.01
+   },
+   {
+    "tahmin": 0.73,
+    "gerceklesen": 0.17
+   },
+   {
+    "tahmin": 5.73,
+    "gerceklesen": 6.28
+   },
+   {
+    "tahmin": 12.39,
+    "gerceklesen": 14.24
+   },
+   {
+    "tahmin": 23.18,
+    "gerceklesen": 24.37
+   },
+   {
+    "tahmin": 37.04,
+    "gerceklesen": 42.12
+   },
+   {
+    "tahmin": 59.21,
+    "gerceklesen": 45.54
+   }
+  ],
+  "onem": [
+   {
+    "ozellik": "Odeme yontemi",
+    "onem": 0.12471
+   },
+   {
+    "ozellik": "Oto-yenileme acik",
+    "onem": 0.07995
+   },
+   {
+    "ozellik": "Onceki odemeyle arasi (gun)",
+    "onem": 0.03442
+   },
+   {
+    "ozellik": "Gecmis islem sayisi",
+    "onem": 0.03265
+   },
+   {
+    "ozellik": "Musteri suresi (gun)",
+    "onem": 0.01478
+   },
+   {
+    "ozellik": "Ortalama odeme",
+    "onem": 0.01068
+   },
+   {
+    "ozellik": "Yas",
+    "onem": 0.00407
+   },
+   {
+    "ozellik": "Sehir",
+    "onem": 0.00341
+   },
+   {
+    "ozellik": "Edinim kanali",
+    "onem": 0.00214
+   },
+   {
+    "ozellik": "Aylik tutar",
+    "onem": 0.00164
+   },
+   {
+    "ozellik": "Odemeden bitise gun",
+    "onem": 0.00119
+   },
+   {
+    "ozellik": "Kayittan bu yana gun",
+    "onem": 0.00097
+   }
+  ]
+ }
+}
