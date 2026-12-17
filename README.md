@@ -14,6 +14,19 @@ bir kaynağa bağlanmaz.
 | Para birimi | Yeni Tayvan doları (NT$), tek para birimi |
 | Rapor | `rapor.html` (~156 KB, Türkçe, mobil uyumlu) |
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Abonelik işinde en çok konuşulan sayı müşteri kaybı. Ama raporlanan kayıp gerçekten kayıp mı, yenilemeyi ne belirliyor? |
+| **Yaklaşım** | Müzik akış servisi KKBOX'ın 23,0 milyon abonelik işleminde iki farklı aktiflik tanımıyla yinelenen geliri ve kaybı hesapladım, yenilemeyi ödeme yöntemi ve abonelik yaşına göre ayırdım ve iptali önceden görmeye çalıştım. |
+| **Bulgu** | Aylık kayıp tanıma göre %7,6 ya da %5,1; aradaki fark 12 ayda 33 milyon NT$ hayalî “yeniden kazanım” üretiyor. Ücretli yenileme medyanı %81,5; yenileme ödeme yöntemine göre %6 ile %95 arasında değişiyor ve ilk ayda %55'e düşüyor. |
+| **Önerilen aksiyon** | Kayıp tanımını panoda sabitlemek; düşük yenilemeli ödeme yöntemi kullananlara dönem bitmeden kart kaydetme teklifini deneyle sınamak; yeni abonelerin ilk 30 gününe odaklanmak; indirim programına kontrol grubu eklemek. |
+
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/abonelik-gelirleri-ve-yenileme-analizi](https://ozgurnurettinozturk.com/abonelik-gelirleri-ve-yenileme-analizi)
+<!-- /ozet -->
+
 ## Veri nasıl alınır
 
 Ham veri bu depoda **yok** ve olamaz: yarışma kuralları yeniden dağıtımı yasaklıyor.
