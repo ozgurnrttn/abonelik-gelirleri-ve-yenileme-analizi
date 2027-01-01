@@ -24,7 +24,7 @@ bir kaynağa bağlanmaz.
 | **Bulgu** | Aylık kayıp tanıma göre %7,6 ya da %5,1; aradaki fark 12 ayda 33 milyon NT$ hayalî “yeniden kazanım” üretiyor. Ücretli yenileme medyanı %81,5; yenileme ödeme yöntemine göre %6 ile %95 arasında değişiyor ve ilk ayda %55'e düşüyor. |
 | **Önerilen aksiyon** | Kayıp tanımını panoda sabitlemek; düşük yenilemeli ödeme yöntemi kullananlara dönem bitmeden kart kaydetme teklifini deneyle sınamak; yeni abonelerin ilk 30 gününe odaklanmak; indirim programına kontrol grubu eklemek. |
 
-Ayrıntılı anlatım: [ozgurnurettinozturk.com/abonelik-gelirleri-ve-yenileme-analizi](https://ozgurnurettinozturk.com/abonelik-gelirleri-ve-yenileme-analizi)
+Ayrıntılı anlatım: [ozgurnurettinozturk.com/abonelik-gelirleri-ve-yenileme-analizi](https://ozgurnurettinozturk.com/projeler/abonelik-gelirleri-ve-yenileme-analizi)
 <!-- /ozet -->
 
 ## Veri nasıl alınır
